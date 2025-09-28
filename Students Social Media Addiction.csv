@@ -1,0 +1,1001 @@
+student_id,age,gender,Academic_Level,Country,Avg_Daily_Usage_Hours,Most_Used_Platform,Affects_Academic_Performance,Sleep_Hours_Per_Night,Mental_Health_Score,Relationship_Status,Conflicts_Over_Social_Media,Addicted_Score
+S1,17,Other,Undergraduate,Bangladesh,5.2,Instagram,Yes,6.5,6,In Relationship,3,8
+S2,17,Male,Graduate,India,2.1,Twitter,No,7.5,8,Single,0,3
+S3,17,Other,Undergraduate,USA,6,TikTok,Yes,5,5,Complicated,4,9
+S4,17,Other,High School,UK,3,YouTube,No,7,7,Single,1,4
+S5,15,Male,Graduate,Canada,4.5,Facebook,Yes,6,6,In Relationship,2,7
+S6,17,Male,Undergraduate,Australia,7.2,Instagram,Yes,4.5,4,Complicated,5,9
+S7,16,Other,Graduate,Germany,1.5,LinkedIn,No,8,9,Single,0,2
+S8,16,Female,Undergraduate,Brazil,5.8,Snapchat,Yes,6,6,In Relationship,2,8
+S9,17,Other,High School,Japan,4,TikTok,No,6.5,7,Single,1,5
+S10,17,Other,Graduate,South Korea,3.3,Instagram,No,7,7,In Relationship,1,4
+S11,16,Other,Undergraduate,France,4.8,Snapchat,Yes,6.2,5,Complicated,3,7
+S12,16,Other,Undergraduate,Spain,5.5,TikTok,Yes,5.8,6,In Relationship,2,8
+S13,15,Male,Graduate,Italy,2.8,LinkedIn,No,7.2,8,Single,1,4
+S14,16,Other,High School,Mexico,6.5,Instagram,Yes,5.5,5,Single,4,9
+S15,16,Female,Undergraduate,Russia,3.7,YouTube,No,6.8,7,In Relationship,2,5
+S16,17,Male,Undergraduate,China,4.2,TikTok,Yes,6,6,Complicated,3,7
+S17,16,Female,Graduate,Sweden,2,LinkedIn,No,7.8,8,Single,0,3
+S18,15,Female,High School,Norway,5,Instagram,Yes,5.7,5,In Relationship,3,8
+S19,16,Female,Undergraduate,Denmark,3.5,Facebook,No,6.7,7,Single,1,5
+S20,17,Female,Undergraduate,Netherlands,4.7,Snapchat,Yes,5.9,6,Complicated,3,7
+S21,17,Male,High School,Belgium,5.3,TikTok,Yes,5.5,5,Single,4,8
+S22,16,Male,Graduate,Switzerland,2.5,LinkedIn,No,7.3,8,In Relationship,1,4
+S23,17,Female,Undergraduate,Austria,4.9,Instagram,Yes,5.8,6,Complicated,3,7
+S24,15,Female,Undergraduate,Portugal,5.7,TikTok,Yes,5.4,5,Single,4,8
+S25,15,Male,Graduate,Greece,3.2,Facebook,No,6.9,7,In Relationship,2,5
+S26,16,Male,High School,Ireland,6.1,Instagram,Yes,5.2,5,Complicated,4,9
+S27,16,Male,Undergraduate,New Zealand,3.8,YouTube,No,6.6,7,Single,1,5
+S28,16,Other,Undergraduate,Singapore,4.4,TikTok,Yes,5.9,6,In Relationship,3,7
+S29,17,Other,Graduate,Malaysia,2.2,LinkedIn,No,7.4,8,Single,0,3
+S30,15,Other,High School,Thailand,5.9,Instagram,Yes,5.3,5,Complicated,4,8
+S31,15,Female,Undergraduate,Vietnam,3.6,Facebook,No,6.7,7,Single,1,5
+S32,17,Other,Undergraduate,Philippines,4.8,Snapchat,Yes,5.7,6,In Relationship,3,7
+S33,15,Female,High School,Indonesia,5.4,TikTok,Yes,5.4,5,Complicated,4,8
+S34,16,Female,Graduate,Taiwan,2.6,LinkedIn,No,7.2,8,Single,1,4
+S35,16,Other,Undergraduate,Hong Kong,4.7,Instagram,Yes,5.8,6,In Relationship,3,7
+S36,16,Female,Undergraduate,Turkey,5.6,TikTok,Yes,5.5,5,Complicated,4,8
+S37,15,Other,Graduate,Israel,3.1,Facebook,No,6.8,7,Single,1,5
+S38,16,Other,High School,UAE,6.2,Instagram,Yes,5.1,5,In Relationship,4,9
+S39,17,Male,Undergraduate,Egypt,3.9,YouTube,No,6.5,7,Complicated,2,6
+S40,17,Other,Undergraduate,Morocco,4.5,TikTok,Yes,5.8,6,Single,3,7
+S41,15,Male,Graduate,South Africa,2.3,LinkedIn,No,7.3,8,In Relationship,1,4
+S42,17,Other,High School,Nigeria,5.8,Instagram,Yes,5.4,5,Complicated,4,8
+S43,17,Other,Undergraduate,Kenya,3.7,Facebook,No,6.6,7,Single,2,5
+S44,15,Male,Undergraduate,Ghana,4.6,Snapchat,Yes,5.7,6,In Relationship,3,7
+S45,16,Male,High School,Argentina,5.5,TikTok,Yes,5.3,5,Single,4,8
+S46,16,Other,Graduate,Chile,2.7,LinkedIn,No,7.1,8,Complicated,1,4
+S47,16,Female,Undergraduate,Colombia,4.8,Instagram,Yes,5.9,6,In Relationship,3,7
+S48,15,Male,Undergraduate,Peru,5.5,TikTok,Yes,5.6,5,Single,4,8
+S49,17,Female,Graduate,Venezuela,3.3,Facebook,No,6.7,7,In Relationship,2,5
+S50,16,Female,High School,Ecuador,6.3,Instagram,Yes,5.2,5,Complicated,4,9
+S51,16,Female,Undergraduate,Uruguay,3.8,YouTube,No,6.4,7,Single,2,6
+S52,15,Male,Undergraduate,Paraguay,4.7,TikTok,Yes,5.8,6,In Relationship,3,7
+S53,16,Female,Graduate,Bolivia,2.4,LinkedIn,No,7.2,8,Complicated,1,4
+S54,15,Male,High School,Costa Rica,5.7,Instagram,Yes,5.5,5,Single,4,8
+S55,17,Female,Undergraduate,Panama,3.6,Facebook,No,6.5,7,In Relationship,2,5
+S56,15,Other,Undergraduate,Jamaica,4.9,Snapchat,Yes,5.6,6,Complicated,3,7
+S57,15,Other,High School,Trinidad,5.6,TikTok,Yes,5.2,5,Single,4,8
+S58,15,Male,Graduate,Bahamas,2.8,LinkedIn,No,7,8,In Relationship,1,4
+S59,15,Other,Undergraduate,Iceland,4.6,Instagram,Yes,5.9,6,Complicated,3,7
+S60,17,Other,Undergraduate,Finland,5.4,TikTok,Yes,5.7,5,Single,4,8
+S61,17,Female,Graduate,Poland,3.1,Facebook,No,7.1,7,Single,1,5
+S62,16,Male,Undergraduate,Romania,5.6,Instagram,Yes,5.6,5,In Relationship,3,8
+S63,17,Female,Undergraduate,Hungary,4.2,TikTok,Yes,6,6,Complicated,3,7
+S64,17,Female,High School,Czech Republic,6.1,Snapchat,Yes,5.2,4,Single,4,9
+S65,16,Female,Graduate,Slovakia,2.3,LinkedIn,No,7.4,8,In Relationship,1,3
+S66,17,Female,Undergraduate,Croatia,4.8,Instagram,Yes,5.8,6,Single,3,7
+S67,15,Female,Undergraduate,Serbia,3.9,YouTube,No,6.5,7,Complicated,2,6
+S68,15,Female,High School,Slovenia,5.7,TikTok,Yes,5.4,5,In Relationship,4,8
+S69,16,Female,Graduate,Bulgaria,2.8,LinkedIn,No,7.2,8,Single,1,4
+S70,16,Male,Undergraduate,Estonia,4.5,Instagram,Yes,5.9,6,Complicated,3,7
+S71,16,Other,High School,Latvia,5.4,Snapchat,Yes,5.5,5,Single,4,8
+S72,15,Female,Graduate,Lithuania,3.2,Facebook,No,6.8,7,In Relationship,2,5
+S73,17,Female,Undergraduate,Ukraine,4.9,TikTok,Yes,5.7,6,Complicated,3,7
+S74,15,Female,Undergraduate,Moldova,5.8,Instagram,Yes,5.3,5,Single,4,8
+S75,16,Female,Graduate,Belarus,2.5,LinkedIn,No,7.3,8,In Relationship,1,4
+S76,17,Female,Undergraduate,Kazakhstan,4.6,Snapchat,Yes,5.8,6,Single,3,7
+S77,17,Female,High School,Uzbekistan,5.5,TikTok,Yes,5.4,5,Complicated,4,8
+S78,15,Other,Graduate,Kyrgyzstan,2.9,Facebook,No,7,7,In Relationship,2,5
+S79,16,Other,Undergraduate,Tajikistan,4.7,YouTube,Yes,5.9,6,Single,3,7
+S80,15,Female,High School,Armenia,5.9,Instagram,Yes,5.2,5,Complicated,4,9
+S81,17,Other,Graduate,Georgia,3,LinkedIn,No,7.1,8,In Relationship,1,4
+S82,15,Male,Undergraduate,Azerbaijan,4.8,TikTok,Yes,5.7,6,Single,3,7
+S83,15,Female,Undergraduate,Cyprus,3.8,Facebook,No,6.6,7,Complicated,2,6
+S84,16,Male,Graduate,Malta,2.7,LinkedIn,No,7.2,8,In Relationship,1,4
+S85,16,Male,High School,Luxembourg,5.6,Snapchat,Yes,5.3,5,Single,4,8
+S86,17,Female,Undergraduate,Monaco,4.5,Instagram,Yes,5.8,6,Complicated,3,7
+S87,15,Other,High School,Andorra,5.3,TikTok,Yes,5.5,5,In Relationship,4,8
+S88,15,Male,Graduate,San Marino,2.6,LinkedIn,No,7.3,8,Single,1,4
+S89,15,Female,Undergraduate,Vatican City,4.4,YouTube,Yes,6,6,Complicated,3,7
+S90,17,Male,High School,Liechtenstein,5.8,Instagram,Yes,5.2,5,Single,4,9
+S91,17,Male,Graduate,Montenegro,2.9,Facebook,No,7,7,In Relationship,2,5
+S92,16,Male,Undergraduate,Albania,4.7,TikTok,Yes,5.8,6,Complicated,3,7
+S93,16,Male,Undergraduate,North Macedonia,3.7,Snapchat,No,6.5,7,Single,2,6
+S94,16,Other,High School,Kosovo,5.5,Instagram,Yes,5.4,5,In Relationship,4,8
+S95,15,Male,Graduate,Bosnia,2.4,LinkedIn,No,7.4,8,Complicated,1,4
+S96,15,Male,Undergraduate,Qatar,4.9,TikTok,Yes,5.7,6,Single,3,7
+S97,16,Male,High School,Kuwait,5.7,Snapchat,Yes,5.3,5,In Relationship,4,8
+S98,15,Other,Graduate,Bahrain,2.8,LinkedIn,No,7.1,8,Complicated,1,4
+S99,16,Male,Undergraduate,Oman,4.6,Instagram,Yes,5.9,6,Single,3,7
+S100,17,Male,Undergraduate,Jordan,5.4,TikTok,Yes,5.5,5,In Relationship,4,8
+S101,16,Other,High School,Lebanon,5.8,YouTube,Yes,5.2,5,Complicated,4,9
+S102,17,Other,Graduate,Iraq,2.5,LinkedIn,No,7.3,8,Single,1,4
+S103,15,Other,Undergraduate,Yemen,4.7,Facebook,Yes,5.8,6,In Relationship,3,7
+S104,16,Male,High School,Syria,5.6,Instagram,Yes,5.4,5,Single,4,8
+S105,15,Other,Graduate,Afghanistan,2.9,LinkedIn,No,7,7,Complicated,2,5
+S106,17,Other,Undergraduate,Pakistan,4.8,TikTok,Yes,5.7,6,In Relationship,3,7
+S107,17,Male,Undergraduate,Nepal,3.8,YouTube,No,6.6,7,Single,2,6
+S108,17,Other,High School,Bhutan,5.5,Snapchat,Yes,5.5,5,Complicated,4,8
+S109,15,Male,Graduate,Sri Lanka,2.6,LinkedIn,No,7.2,8,In Relationship,1,4
+S110,15,Female,Undergraduate,Maldives,4.9,Instagram,Yes,5.8,6,Single,3,7
+S111,15,Other,Undergraduate,Bangladesh,6.1,Instagram,Yes,6.2,5,Single,4,8
+S112,15,Female,Undergraduate,India,5.8,TikTok,Yes,5.9,6,In Relationship,3,7
+S113,17,Male,Undergraduate,Nepal,4.9,Facebook,No,7.1,7,Single,2,5
+S114,17,Other,Graduate,Pakistan,5.5,Instagram,Yes,6,5,Single,4,8
+S115,16,Male,Undergraduate,Sri Lanka,5.2,TikTok,Yes,6.3,6,In Relationship,3,7
+S116,16,Female,Undergraduate,Maldives,4.8,Instagram,No,7.2,8,Single,2,5
+S117,15,Male,Graduate,Bangladesh,6,Facebook,Yes,5.8,5,In Relationship,4,8
+S118,17,Other,Undergraduate,India,5.7,Instagram,Yes,6.1,6,Single,3,7
+S119,17,Other,Graduate,Nepal,4.7,TikTok,No,7.3,7,Single,2,5
+S120,17,Female,Undergraduate,Pakistan,5.4,Instagram,Yes,6.2,5,In Relationship,4,8
+S121,16,Male,Undergraduate,Sri Lanka,5.9,Facebook,Yes,5.9,6,Single,3,7
+S122,16,Other,Graduate,Maldives,4.6,Instagram,No,7.4,8,In Relationship,2,5
+S123,17,Female,Undergraduate,Bangladesh,5.3,TikTok,Yes,6.3,5,Single,4,8
+S124,17,Other,Graduate,India,5.8,Instagram,Yes,5.8,6,In Relationship,3,7
+S125,17,Other,Undergraduate,Nepal,4.5,Facebook,No,7.5,7,Single,2,5
+S126,16,Male,Graduate,Pakistan,5.2,Instagram,Yes,6.4,5,In Relationship,4,8
+S127,17,Other,Undergraduate,Sri Lanka,5.7,TikTok,Yes,5.7,6,Single,3,7
+S128,17,Male,Undergraduate,Maldives,4.4,Instagram,No,7.6,8,In Relationship,2,5
+S129,15,Other,Graduate,Bangladesh,5.1,Facebook,Yes,6.5,5,Single,4,8
+S130,15,Female,Graduate,India,5.6,Instagram,Yes,5.6,6,In Relationship,3,7
+S131,16,Other,Undergraduate,Nepal,4.3,TikTok,No,7.7,7,Single,2,5
+S132,17,Male,Undergraduate,Pakistan,5,Instagram,Yes,6.6,5,In Relationship,4,8
+S133,17,Male,Graduate,Sri Lanka,5.5,Facebook,Yes,5.5,6,Single,3,7
+S134,15,Female,Graduate,Maldives,4.2,Instagram,No,7.8,8,In Relationship,2,5
+S135,16,Other,Undergraduate,Bangladesh,4.9,TikTok,Yes,6.7,5,Single,4,8
+S136,15,Other,Undergraduate,India,5.4,Instagram,Yes,5.4,6,In Relationship,3,7
+S137,15,Female,Graduate,Nepal,4.1,Facebook,No,7.9,7,Single,2,5
+S138,15,Other,Graduate,Pakistan,4.8,Instagram,Yes,6.8,5,In Relationship,4,8
+S139,15,Other,Undergraduate,Sri Lanka,5.3,TikTok,Yes,5.3,6,Single,3,7
+S140,17,Male,Undergraduate,Maldives,4,Instagram,No,8,8,In Relationship,2,5
+S141,17,Other,Graduate,Bangladesh,4.7,Facebook,Yes,6.9,5,Single,4,8
+S142,15,Other,Graduate,India,5.2,Instagram,Yes,5.2,6,In Relationship,3,7
+S143,16,Female,Undergraduate,Nepal,3.9,TikTok,No,8.1,7,Single,2,5
+S144,16,Female,Undergraduate,Pakistan,4.6,Instagram,Yes,7,5,In Relationship,4,8
+S145,16,Male,Graduate,Sri Lanka,5.1,Facebook,Yes,5.1,6,Single,3,7
+S146,16,Other,Graduate,Maldives,3.8,Instagram,No,8.2,8,In Relationship,2,5
+S147,15,Other,Undergraduate,Bangladesh,4.5,TikTok,Yes,7.1,5,Single,4,8
+S148,17,Other,Undergraduate,India,5,Instagram,Yes,5,6,In Relationship,3,7
+S149,16,Male,Graduate,Nepal,3.7,Facebook,No,8.3,7,Single,2,5
+S150,15,Male,Graduate,Pakistan,4.4,Instagram,Yes,7.2,5,In Relationship,4,8
+S151,16,Female,Undergraduate,Sri Lanka,4.9,TikTok,Yes,4.9,6,Single,3,7
+S152,16,Male,Undergraduate,Maldives,3.6,Instagram,No,8.4,8,In Relationship,2,5
+S153,15,Other,Graduate,Bangladesh,4.3,Facebook,Yes,7.3,5,Single,4,8
+S154,17,Other,Graduate,India,4.8,Instagram,Yes,4.8,6,In Relationship,3,7
+S155,17,Male,Undergraduate,Nepal,3.5,TikTok,No,8.5,7,Single,2,5
+S156,15,Other,Undergraduate,Pakistan,4.2,Instagram,Yes,7.4,5,In Relationship,4,8
+S157,17,Other,Graduate,Sri Lanka,4.7,Facebook,Yes,4.7,6,Single,3,7
+S158,15,Male,Graduate,Maldives,3.4,Instagram,No,8.6,8,In Relationship,2,5
+S159,15,Male,Undergraduate,Bangladesh,4.1,TikTok,Yes,7.5,5,Single,4,8
+S160,15,Other,Undergraduate,India,4.6,Instagram,Yes,4.6,6,In Relationship,3,7
+S161,17,Other,Undergraduate,Bangladesh,5.3,Instagram,Yes,6.1,5,Single,3,7
+S162,15,Other,Graduate,India,4.8,Facebook,No,7.2,7,In Relationship,2,6
+S163,16,Female,Undergraduate,Nepal,5.5,TikTok,Yes,5.9,6,Single,4,8
+S164,17,Female,Graduate,Pakistan,4.7,Instagram,Yes,6.3,5,In Relationship,3,7
+S165,17,Female,Undergraduate,Sri Lanka,5.1,Facebook,No,7,7,Single,2,5
+S166,17,Male,Graduate,Maldives,5.4,TikTok,Yes,6,6,In Relationship,4,8
+S167,17,Female,Undergraduate,Bangladesh,4.9,Instagram,Yes,6.4,5,Single,3,7
+S168,16,Male,Graduate,India,5.2,Facebook,No,7.1,7,In Relationship,2,6
+S169,17,Male,Undergraduate,Nepal,5.6,TikTok,Yes,5.8,6,Single,4,8
+S170,17,Female,Graduate,Pakistan,4.6,Instagram,Yes,6.5,5,In Relationship,3,7
+S171,15,Female,Undergraduate,Sri Lanka,5,Facebook,No,7.3,7,Single,2,5
+S172,17,Female,Graduate,Maldives,5.3,TikTok,Yes,5.7,6,In Relationship,4,8
+S173,16,Other,Undergraduate,Bangladesh,4.8,Instagram,Yes,6.6,5,Single,3,7
+S174,16,Female,Graduate,India,5.1,Facebook,No,7.4,7,In Relationship,2,6
+S175,16,Other,Undergraduate,Nepal,5.7,TikTok,Yes,5.6,6,Single,4,8
+S176,16,Male,Graduate,Pakistan,4.5,Instagram,Yes,6.7,5,In Relationship,3,7
+S177,17,Other,Undergraduate,Sri Lanka,4.9,Facebook,No,7.5,7,Single,2,5
+S178,17,Female,Graduate,Maldives,5.2,TikTok,Yes,5.5,6,In Relationship,4,8
+S179,16,Male,Undergraduate,Bangladesh,4.7,Instagram,Yes,6.8,5,Single,3,7
+S180,16,Male,Graduate,India,5,Facebook,No,7.6,7,In Relationship,2,6
+S181,17,Male,Undergraduate,Nepal,5.8,TikTok,Yes,5.4,6,Single,4,8
+S182,16,Other,Graduate,Pakistan,4.4,Instagram,Yes,6.9,5,In Relationship,3,7
+S183,15,Female,Undergraduate,Sri Lanka,4.8,Facebook,No,7.7,7,Single,2,5
+S184,16,Male,Graduate,Maldives,5.1,TikTok,Yes,5.3,6,In Relationship,4,8
+S185,16,Male,Undergraduate,Bangladesh,4.6,Instagram,Yes,7,5,Single,3,7
+S186,15,Male,Graduate,India,4.9,Facebook,No,7.8,7,In Relationship,2,6
+S187,15,Other,Undergraduate,Nepal,5.9,TikTok,Yes,5.2,6,Single,4,8
+S188,17,Other,Graduate,Pakistan,4.3,Instagram,Yes,7.1,5,In Relationship,3,7
+S189,17,Female,Undergraduate,Sri Lanka,4.7,Facebook,No,7.9,7,Single,2,5
+S190,15,Other,Graduate,Maldives,5,TikTok,Yes,5.1,6,In Relationship,4,8
+S191,15,Male,Undergraduate,Bangladesh,4.5,Instagram,Yes,7.2,5,Single,3,7
+S192,17,Female,Graduate,India,4.8,Facebook,No,8,7,In Relationship,2,6
+S193,16,Male,Undergraduate,Nepal,6,TikTok,Yes,5,6,Single,4,8
+S194,15,Male,Graduate,Pakistan,4.2,Instagram,Yes,7.3,5,In Relationship,3,7
+S195,17,Other,Undergraduate,Sri Lanka,4.6,Facebook,No,8.1,7,Single,2,5
+S196,16,Female,Graduate,Maldives,4.9,TikTok,Yes,4.9,6,In Relationship,4,8
+S197,15,Other,Undergraduate,Bangladesh,4.4,Instagram,Yes,7.4,5,Single,3,7
+S198,16,Other,Graduate,India,4.7,Facebook,No,8.2,7,In Relationship,2,6
+S199,17,Female,Undergraduate,Nepal,6.1,TikTok,Yes,4.8,6,Single,4,8
+S200,15,Male,Graduate,Pakistan,4.1,Instagram,Yes,7.5,5,In Relationship,3,7
+S201,16,Male,Undergraduate,Sri Lanka,4.5,Facebook,No,8.3,7,Single,2,5
+S202,15,Female,Graduate,Maldives,4.8,TikTok,Yes,4.7,6,In Relationship,4,8
+S203,16,Male,Undergraduate,Bangladesh,4.3,Instagram,Yes,7.6,5,Single,3,7
+S204,17,Female,Graduate,India,4.6,Facebook,No,8.4,7,In Relationship,2,6
+S205,17,Female,Undergraduate,Nepal,6.2,TikTok,Yes,4.6,6,Single,4,8
+S206,15,Other,Graduate,Pakistan,4,Instagram,Yes,7.7,5,In Relationship,3,7
+S207,16,Female,Undergraduate,Sri Lanka,4.4,Facebook,No,8.5,7,Single,2,5
+S208,15,Other,Graduate,Maldives,4.7,TikTok,Yes,4.5,6,In Relationship,4,8
+S209,15,Male,Undergraduate,Bangladesh,4.2,Instagram,Yes,7.8,5,Single,3,7
+S210,16,Male,Graduate,India,4.5,Facebook,No,8.6,7,In Relationship,2,6
+S211,16,Male,Undergraduate,Nepal,6.3,TikTok,Yes,4.4,6,Single,4,8
+S212,16,Male,Graduate,Pakistan,3.9,Instagram,Yes,7.9,5,In Relationship,3,7
+S213,17,Other,Undergraduate,Sri Lanka,4.3,Facebook,No,8.7,7,Single,2,5
+S214,15,Male,Graduate,Maldives,4.6,TikTok,Yes,4.3,6,In Relationship,4,8
+S215,15,Female,Undergraduate,Bangladesh,4.1,Instagram,Yes,8,5,Single,3,7
+S216,17,Female,Graduate,India,4.4,Facebook,No,8.8,7,In Relationship,2,6
+S217,16,Female,Undergraduate,Nepal,6.4,TikTok,Yes,4.2,6,Single,4,8
+S218,17,Other,Graduate,Pakistan,3.8,Instagram,Yes,8.1,5,In Relationship,3,7
+S219,17,Male,Undergraduate,Sri Lanka,4.2,Facebook,No,8.9,7,Single,2,5
+S220,17,Male,Graduate,Maldives,4.5,TikTok,Yes,4.1,6,In Relationship,4,8
+S221,15,Male,Undergraduate,USA,6.5,Instagram,Yes,6,5,Single,4,9
+S222,17,Other,Graduate,UK,5.8,TikTok,Yes,6.5,6,In Relationship,3,7
+S223,15,Female,Undergraduate,Australia,4.5,Instagram,No,7.5,8,Single,2,5
+S224,15,Female,Graduate,Germany,4.2,Facebook,No,7.8,7,In Relationship,2,4
+S225,15,Male,Undergraduate,Japan,3.8,LINE,No,7.9,8,Single,1,3
+S226,16,Female,Graduate,Italy,5.5,Instagram,Yes,6.8,6,Single,3,7
+S227,15,Female,Undergraduate,South Korea,5.2,KakaoTalk,Yes,6.5,6,In Relationship,3,6
+S228,15,Other,Graduate,Russia,4.8,VKontakte,No,7.2,7,Single,2,5
+S229,16,Other,Undergraduate,USA,7,TikTok,Yes,5.8,4,In Relationship,4,9
+S230,15,Other,Graduate,UK,5.5,Instagram,Yes,6.7,6,Single,3,7
+S231,17,Other,Undergraduate,Australia,4.7,Facebook,No,7.4,7,In Relationship,2,5
+S232,17,Male,Graduate,Germany,4,Instagram,No,7.9,8,Single,1,4
+S233,15,Other,Undergraduate,Japan,3.5,LINE,No,8,8,Single,1,3
+S234,16,Female,Graduate,Italy,5.7,TikTok,Yes,6.5,5,In Relationship,3,8
+S235,17,Male,Undergraduate,South Korea,5,KakaoTalk,Yes,6.8,6,Single,3,6
+S236,16,Female,Graduate,Russia,4.5,VKontakte,No,7.4,7,In Relationship,2,5
+S237,16,Female,Undergraduate,USA,6.8,Instagram,Yes,5.9,4,Single,4,9
+S238,17,Female,Graduate,UK,5.6,Facebook,Yes,6.6,6,In Relationship,3,7
+S239,16,Other,Undergraduate,Australia,4.6,Instagram,No,7.3,7,Single,2,5
+S240,17,Other,Graduate,Germany,4.1,Facebook,No,7.7,8,In Relationship,2,4
+S241,16,Male,Undergraduate,Japan,3.7,LINE,No,7.8,8,Single,1,3
+S242,17,Male,Graduate,Italy,5.4,Instagram,Yes,6.7,5,Single,3,7
+S243,15,Other,Undergraduate,South Korea,5.1,KakaoTalk,Yes,6.6,6,In Relationship,3,6
+S244,17,Female,Graduate,Russia,4.7,VKontakte,No,7.3,7,Single,2,5
+S245,17,Male,Undergraduate,USA,6.9,TikTok,Yes,5.7,4,In Relationship,4,9
+S246,17,Other,Graduate,UK,5.7,Instagram,Yes,6.4,6,Single,3,7
+S247,17,Other,Undergraduate,Australia,4.8,Facebook,No,7.2,7,In Relationship,2,5
+S248,16,Other,Graduate,Germany,3.9,Instagram,No,7.8,8,Single,1,4
+S249,15,Female,Undergraduate,Japan,3.6,LINE,No,8.1,8,Single,1,3
+S250,17,Other,Graduate,Italy,5.6,TikTok,Yes,6.6,5,In Relationship,3,8
+S251,16,Other,Undergraduate,South Korea,4.9,KakaoTalk,Yes,6.9,6,Single,3,6
+S252,15,Other,Graduate,Russia,4.6,VKontakte,No,7.5,7,In Relationship,2,5
+S253,15,Other,Undergraduate,USA,6.7,Instagram,Yes,5.8,4,Single,4,9
+S254,15,Male,Graduate,UK,5.4,Facebook,Yes,6.5,6,In Relationship,3,7
+S255,15,Male,Undergraduate,Australia,4.4,Instagram,No,7.4,7,Single,2,5
+S256,17,Other,Graduate,Germany,4,Facebook,No,7.6,8,In Relationship,2,4
+S257,17,Female,Undergraduate,Japan,3.4,LINE,No,8.2,8,Single,1,3
+S258,16,Male,Graduate,Italy,5.3,Instagram,Yes,6.8,5,Single,3,7
+S259,16,Other,Undergraduate,South Korea,5,KakaoTalk,Yes,6.7,6,In Relationship,3,6
+S260,16,Male,Graduate,Russia,4.4,VKontakte,No,7.6,7,Single,2,5
+S261,15,Male,Undergraduate,USA,6.6,TikTok,Yes,5.6,4,In Relationship,4,9
+S262,15,Female,Graduate,UK,5.3,Instagram,Yes,6.3,6,Single,3,7
+S263,17,Other,Undergraduate,Australia,4.3,Facebook,No,7.5,7,In Relationship,2,5
+S264,15,Other,Graduate,Germany,3.8,Instagram,No,7.7,8,Single,1,4
+S265,15,Female,Undergraduate,Japan,3.3,LINE,No,8.3,8,Single,1,3
+S266,15,Female,Graduate,Italy,5.2,TikTok,Yes,6.9,5,In Relationship,3,8
+S267,16,Other,Undergraduate,South Korea,4.8,KakaoTalk,Yes,7,6,Single,3,6
+S268,16,Other,Graduate,Russia,4.3,VKontakte,No,7.7,7,In Relationship,2,5
+S269,17,Female,Undergraduate,USA,6.4,Instagram,Yes,5.7,4,Single,4,9
+S270,15,Male,Graduate,UK,5.2,Facebook,Yes,6.4,6,In Relationship,3,7
+S271,15,Male,Undergraduate,Australia,4.5,Instagram,No,7.3,7,Single,2,5
+S272,17,Female,Graduate,Germany,3.7,Facebook,No,7.8,8,In Relationship,1,4
+S273,15,Male,Undergraduate,Japan,3.2,LINE,No,8.4,8,Single,1,3
+S274,15,Female,Graduate,Italy,5.4,Instagram,Yes,6.7,5,Single,3,7
+S275,16,Male,Undergraduate,South Korea,4.7,KakaoTalk,Yes,7.1,6,In Relationship,3,6
+S276,17,Male,Graduate,Russia,4.2,VKontakte,No,7.8,7,Single,2,5
+S277,17,Other,Undergraduate,USA,6.6,TikTok,Yes,5.5,4,In Relationship,4,9
+S278,17,Other,Graduate,UK,5.1,Instagram,Yes,6.5,6,Single,3,7
+S279,17,Male,Undergraduate,Australia,4.4,Facebook,No,7.4,7,In Relationship,2,5
+S280,16,Male,Graduate,Germany,3.6,Instagram,No,7.9,8,Single,1,4
+S281,16,Other,Undergraduate,Japan,3.1,LINE,No,8.5,8,Single,1,3
+S282,15,Other,Graduate,Italy,5.3,TikTok,Yes,6.8,5,In Relationship,3,8
+S283,15,Other,Undergraduate,South Korea,4.6,KakaoTalk,Yes,7.2,6,Single,3,6
+S284,15,Female,Graduate,Russia,4.1,VKontakte,No,7.9,7,In Relationship,2,5
+S285,15,Male,Undergraduate,USA,6.7,Instagram,Yes,5.4,4,Single,4,9
+S286,16,Other,Graduate,UK,5,Facebook,Yes,6.6,6,In Relationship,3,7
+S287,17,Male,Undergraduate,Australia,4.3,Instagram,No,7.5,7,Single,2,5
+S288,16,Female,Graduate,Germany,3.5,Facebook,No,8,8,In Relationship,1,4
+S289,15,Female,Undergraduate,Japan,3,LINE,No,8.6,8,Single,1,3
+S290,16,Other,Graduate,Italy,5.2,Instagram,Yes,6.9,5,Single,3,7
+S291,17,Female,Undergraduate,South Korea,4.5,KakaoTalk,Yes,7.3,6,In Relationship,3,6
+S292,17,Male,Graduate,Russia,4,VKontakte,No,8,7,Single,2,5
+S293,16,Other,Undergraduate,USA,6.8,TikTok,Yes,5.3,4,In Relationship,4,9
+S294,16,Male,Graduate,UK,4.9,Instagram,Yes,6.7,6,Single,3,7
+S295,16,Male,Undergraduate,Australia,4.2,Facebook,No,7.6,7,In Relationship,2,5
+S296,15,Female,Graduate,Germany,3.4,Instagram,No,8.1,8,Single,1,4
+S297,16,Female,Undergraduate,Japan,2.9,LINE,No,8.7,8,Single,1,3
+S298,16,Female,Graduate,Italy,5.1,TikTok,Yes,7,5,In Relationship,3,8
+S299,16,Female,Undergraduate,South Korea,4.4,KakaoTalk,Yes,7.4,6,Single,3,6
+S300,17,Female,Graduate,Russia,3.9,VKontakte,No,8.1,7,In Relationship,2,5
+S301,17,Other,Undergraduate,USA,6.9,Instagram,Yes,5.2,4,Single,4,9
+S302,15,Male,Graduate,UK,4.8,Facebook,Yes,6.8,6,In Relationship,3,7
+S303,15,Male,Undergraduate,Australia,4.1,Instagram,No,7.7,7,Single,2,5
+S304,17,Male,Graduate,Germany,3.3,Facebook,No,8.2,8,In Relationship,1,4
+S305,17,Male,Undergraduate,Japan,2.8,LINE,No,8.8,8,Single,1,3
+S306,17,Female,Graduate,Italy,5,Instagram,Yes,7.1,5,Single,3,7
+S307,16,Male,Undergraduate,South Korea,4.3,KakaoTalk,Yes,7.5,6,In Relationship,3,6
+S308,16,Other,Graduate,Russia,3.8,VKontakte,No,8.2,7,Single,2,5
+S309,17,Other,Undergraduate,USA,7,TikTok,Yes,5.1,4,In Relationship,4,9
+S310,16,Male,Graduate,UK,4.7,Instagram,Yes,6.9,6,Single,3,7
+S311,16,Male,Undergraduate,Australia,4,Facebook,No,7.8,7,In Relationship,2,5
+S312,15,Other,Graduate,Germany,3.2,Instagram,No,8.3,8,Single,1,4
+S313,17,Other,Undergraduate,Japan,2.7,LINE,No,8.9,8,Single,1,3
+S314,17,Female,Graduate,Italy,4.9,TikTok,Yes,7.2,5,In Relationship,3,8
+S315,16,Other,Undergraduate,South Korea,4.2,KakaoTalk,Yes,7.6,6,Single,3,6
+S316,17,Female,Graduate,Russia,3.7,VKontakte,No,8.3,7,In Relationship,2,5
+S317,15,Female,Undergraduate,USA,7.1,Instagram,Yes,5,4,Single,4,9
+S318,15,Female,Graduate,UK,4.6,Facebook,Yes,7,6,In Relationship,3,7
+S319,15,Female,Undergraduate,Australia,3.9,Instagram,No,7.9,7,Single,2,5
+S320,17,Female,Graduate,Germany,3.1,Facebook,No,8.4,8,In Relationship,1,4
+S321,17,Male,Undergraduate,Spain,5.2,Instagram,Yes,6.8,6,Single,3,7
+S322,17,Other,Graduate,Denmark,4.1,Facebook,No,7.8,8,In Relationship,2,4
+S323,17,Female,Undergraduate,Ireland,5,Instagram,Yes,7,7,Single,3,6
+S324,17,Other,Graduate,India,5.8,WhatsApp,Yes,6.5,5,In Relationship,4,8
+S325,15,Other,Undergraduate,Switzerland,4,Instagram,No,7.9,8,Single,2,4
+S326,16,Female,Graduate,Turkey,5.5,Instagram,Yes,6.7,6,Single,3,7
+S327,15,Male,Undergraduate,USA,6.8,TikTok,Yes,5.5,5,In Relationship,4,9
+S328,17,Female,Graduate,Mexico,5.6,WhatsApp,Yes,6.6,6,Single,3,7
+S329,15,Male,Undergraduate,France,4.5,Instagram,No,7.5,7,In Relationship,2,5
+S330,17,Other,Graduate,Canada,5.3,Instagram,Yes,6.9,6,Single,3,7
+S331,17,Male,Undergraduate,Spain,5.1,TikTok,Yes,6.7,6,Single,3,7
+S332,15,Male,Graduate,Denmark,3.9,Facebook,No,7.9,8,In Relationship,2,4
+S333,17,Male,Undergraduate,Ireland,4.8,Instagram,Yes,7.1,7,Single,3,6
+S334,16,Other,Graduate,India,5.9,WhatsApp,Yes,6.4,5,In Relationship,4,8
+S335,17,Other,Undergraduate,Switzerland,3.8,Instagram,No,8,8,Single,2,4
+S336,16,Male,Graduate,Turkey,5.4,TikTok,Yes,6.8,6,Single,3,7
+S337,16,Male,Undergraduate,USA,6.9,Instagram,Yes,5.4,5,In Relationship,4,9
+S338,17,Female,Graduate,Mexico,5.7,WhatsApp,Yes,6.5,6,Single,3,7
+S339,15,Male,Undergraduate,France,4.4,Instagram,No,7.6,7,In Relationship,2,5
+S340,16,Female,Graduate,Canada,5.2,TikTok,Yes,7,6,Single,3,7
+S341,15,Male,Undergraduate,Spain,5,Instagram,Yes,6.9,6,Single,3,7
+S342,16,Female,Graduate,Denmark,3.8,Facebook,No,8,8,In Relationship,2,4
+S343,17,Other,Undergraduate,Ireland,4.7,TikTok,Yes,7.2,7,Single,3,6
+S344,17,Male,Graduate,India,6,WhatsApp,Yes,6.3,5,In Relationship,4,8
+S345,16,Male,Undergraduate,Switzerland,3.7,Instagram,No,8.1,8,Single,2,4
+S346,17,Male,Graduate,Turkey,5.3,Instagram,Yes,6.9,6,Single,3,7
+S347,16,Male,Undergraduate,USA,7,TikTok,Yes,5.3,5,In Relationship,4,9
+S348,17,Female,Graduate,Mexico,5.8,WhatsApp,Yes,6.4,6,Single,3,7
+S349,15,Male,Undergraduate,France,4.3,Instagram,No,7.7,7,In Relationship,2,5
+S350,17,Other,Graduate,Canada,5.1,Instagram,Yes,7.1,6,Single,3,7
+S351,15,Other,Undergraduate,Spain,4.9,TikTok,Yes,7,6,Single,3,7
+S352,17,Male,Graduate,Denmark,3.7,Facebook,No,8.1,8,In Relationship,2,4
+S353,15,Other,Undergraduate,Ireland,4.6,Instagram,Yes,7.3,7,Single,3,6
+S354,17,Male,Graduate,India,6.1,WhatsApp,Yes,6.2,5,In Relationship,4,8
+S355,15,Male,Undergraduate,Switzerland,3.6,Instagram,No,8.2,8,Single,2,4
+S356,16,Other,Graduate,Turkey,5.2,TikTok,Yes,7,6,Single,3,7
+S357,16,Male,Undergraduate,USA,7.1,Instagram,Yes,5.2,5,In Relationship,4,9
+S358,15,Other,Graduate,Mexico,5.9,WhatsApp,Yes,6.3,6,Single,3,7
+S359,17,Female,Undergraduate,France,4.2,Instagram,No,7.8,7,In Relationship,2,5
+S360,15,Male,Graduate,Canada,5,TikTok,Yes,7.2,6,Single,3,7
+S361,17,Female,Undergraduate,Spain,4.8,Instagram,Yes,7.1,6,Single,3,7
+S362,16,Other,Graduate,Denmark,3.6,Facebook,No,8.2,8,In Relationship,2,4
+S363,17,Female,Undergraduate,Ireland,4.5,TikTok,Yes,7.4,7,Single,3,6
+S364,16,Female,Graduate,India,6.2,WhatsApp,Yes,6.1,5,In Relationship,4,8
+S365,17,Other,Undergraduate,Switzerland,3.5,Instagram,No,8.3,8,Single,2,4
+S366,17,Female,Graduate,Turkey,5.1,Instagram,Yes,7.1,6,Single,3,7
+S367,17,Female,Undergraduate,USA,7.2,TikTok,Yes,5.1,5,In Relationship,4,9
+S368,15,Other,Graduate,Mexico,6,WhatsApp,Yes,6.2,6,Single,3,7
+S369,15,Female,Undergraduate,France,4.1,Instagram,No,7.9,7,In Relationship,2,5
+S370,16,Other,Graduate,Canada,4.9,Instagram,Yes,7.3,6,Single,3,7
+S371,16,Female,Undergraduate,Spain,4.7,TikTok,Yes,7.2,6,Single,3,7
+S372,15,Other,Graduate,Denmark,3.5,Facebook,No,8.3,8,In Relationship,2,4
+S373,16,Other,Undergraduate,Ireland,4.4,Instagram,Yes,7.5,7,Single,3,6
+S374,15,Female,Graduate,India,6.3,WhatsApp,Yes,6,5,In Relationship,4,8
+S375,17,Female,Undergraduate,Switzerland,3.4,Instagram,No,8.4,8,Single,2,4
+S376,16,Female,Graduate,Turkey,5,TikTok,Yes,7.2,6,Single,3,7
+S377,16,Male,Undergraduate,USA,7.3,Instagram,Yes,5,5,In Relationship,4,9
+S378,15,Male,Graduate,Mexico,6.1,WhatsApp,Yes,6.1,6,Single,3,7
+S379,16,Male,Undergraduate,France,4,Instagram,No,8,7,In Relationship,2,5
+S380,16,Other,Graduate,Canada,4.8,TikTok,Yes,7.4,6,Single,3,7
+S381,17,Female,Undergraduate,Spain,4.6,Instagram,Yes,7.3,6,Single,3,7
+S382,16,Other,Graduate,Denmark,3.4,Facebook,No,8.4,8,In Relationship,2,4
+S383,17,Male,Undergraduate,Ireland,4.3,TikTok,Yes,7.6,7,Single,3,6
+S384,15,Female,Graduate,India,6.4,WhatsApp,Yes,5.9,5,In Relationship,4,8
+S385,16,Other,Undergraduate,Switzerland,3.3,Instagram,No,8.5,8,Single,2,4
+S386,17,Female,Graduate,Turkey,4.9,Instagram,Yes,7.3,6,Single,3,7
+S387,15,Other,Undergraduate,USA,7.4,TikTok,Yes,4.9,5,In Relationship,4,9
+S388,16,Female,Graduate,Mexico,6.2,WhatsApp,Yes,6,6,Single,3,7
+S389,15,Male,Undergraduate,France,3.9,Instagram,No,8.1,7,In Relationship,2,5
+S390,16,Male,Graduate,Canada,4.7,Instagram,Yes,7.5,6,Single,3,7
+S391,15,Female,Undergraduate,Spain,4.5,TikTok,Yes,7.4,6,Single,3,7
+S392,15,Other,Graduate,Denmark,3.3,Facebook,No,8.5,8,In Relationship,2,4
+S393,17,Male,Undergraduate,Ireland,4.2,Instagram,Yes,7.7,7,Single,3,6
+S394,15,Male,Graduate,India,6.5,WhatsApp,Yes,5.8,5,In Relationship,4,8
+S395,16,Male,Undergraduate,Switzerland,3.2,Instagram,No,8.6,8,Single,2,4
+S396,16,Female,Graduate,Turkey,4.8,TikTok,Yes,7.4,6,Single,3,7
+S397,17,Female,Undergraduate,USA,7.5,Instagram,Yes,4.8,5,In Relationship,4,9
+S398,16,Other,Graduate,Mexico,6.3,WhatsApp,Yes,5.9,6,Single,3,7
+S399,16,Other,Undergraduate,France,3.8,Instagram,No,8.2,7,In Relationship,2,5
+S400,16,Other,Graduate,Canada,4.6,TikTok,Yes,7.6,6,Single,3,7
+S401,15,Female,Undergraduate,Spain,4.4,Instagram,Yes,7.5,6,Single,3,7
+S402,15,Female,Graduate,Denmark,3.2,Facebook,No,8.6,8,In Relationship,2,4
+S403,16,Other,Undergraduate,Ireland,4.1,TikTok,Yes,7.8,7,Single,3,6
+S404,17,Other,Graduate,India,6.6,WhatsApp,Yes,5.7,5,In Relationship,4,8
+S405,15,Female,Undergraduate,Switzerland,3.1,Instagram,No,8.7,8,Single,2,4
+S406,17,Other,Graduate,Turkey,4.7,Instagram,Yes,7.5,6,Single,3,7
+S407,16,Male,Undergraduate,USA,7.6,TikTok,Yes,4.7,5,In Relationship,4,9
+S408,16,Female,Graduate,Mexico,6.4,WhatsApp,Yes,5.8,6,Single,3,7
+S409,15,Other,Undergraduate,France,3.7,Instagram,No,8.3,7,In Relationship,2,5
+S410,16,Female,Graduate,Canada,4.5,Instagram,Yes,7.7,6,Single,3,7
+S411,15,Male,Undergraduate,Spain,4.3,TikTok,Yes,7.6,6,Single,3,7
+S412,16,Female,Graduate,Denmark,3.1,Facebook,No,8.7,8,In Relationship,2,4
+S413,16,Female,Undergraduate,Ireland,4,Instagram,Yes,7.9,7,Single,3,6
+S414,15,Female,Graduate,India,6.7,WhatsApp,Yes,5.6,5,In Relationship,4,8
+S415,15,Female,Undergraduate,Switzerland,3,Instagram,No,8.8,8,Single,2,4
+S416,15,Male,Graduate,Turkey,4.6,TikTok,Yes,7.6,6,Single,3,7
+S417,16,Female,Undergraduate,USA,7.7,Instagram,Yes,4.6,5,In Relationship,4,9
+S418,16,Female,Graduate,Mexico,6.5,WhatsApp,Yes,5.7,6,Single,3,7
+S419,17,Other,Undergraduate,France,3.6,Instagram,No,8.4,7,In Relationship,2,5
+S420,15,Female,Graduate,Canada,4.4,TikTok,Yes,7.8,6,Single,3,7
+S421,16,Other,Undergraduate,Spain,4.2,Instagram,Yes,7.7,6,Single,3,7
+S422,16,Male,Graduate,Denmark,3,Facebook,No,8.8,8,In Relationship,2,4
+S423,15,Male,Undergraduate,Ireland,3.9,TikTok,Yes,8,7,Single,3,6
+S424,17,Male,Graduate,India,6.8,WhatsApp,Yes,5.5,5,In Relationship,4,8
+S425,15,Male,Undergraduate,Switzerland,2.9,Instagram,No,8.9,8,Single,2,4
+S426,17,Other,Graduate,Turkey,4.5,Instagram,Yes,7.7,6,Single,3,7
+S427,16,Female,Undergraduate,USA,7.8,TikTok,Yes,4.5,5,In Relationship,4,9
+S428,17,Male,Graduate,Mexico,6.6,WhatsApp,Yes,5.6,6,Single,3,7
+S429,16,Female,Undergraduate,France,3.5,Instagram,No,8.5,7,In Relationship,2,5
+S430,15,Other,Graduate,Canada,4.3,Instagram,Yes,7.9,6,Single,3,7
+S431,15,Other,Undergraduate,Spain,4.1,TikTok,Yes,7.8,6,Single,3,7
+S432,15,Other,Graduate,Denmark,2.9,Facebook,No,8.9,8,In Relationship,2,4
+S433,17,Male,Undergraduate,Ireland,3.8,Instagram,Yes,8.1,7,Single,3,6
+S434,16,Female,Graduate,India,6.9,WhatsApp,Yes,5.4,5,In Relationship,4,8
+S435,15,Female,Undergraduate,Switzerland,2.8,Instagram,No,9,8,Single,2,4
+S436,15,Female,Graduate,Turkey,4.4,TikTok,Yes,7.8,6,Single,3,7
+S437,16,Other,Undergraduate,USA,7.9,Instagram,Yes,4.4,5,In Relationship,4,9
+S438,15,Male,Graduate,Mexico,6.7,WhatsApp,Yes,5.5,6,Single,3,7
+S439,16,Other,Undergraduate,France,3.4,Instagram,No,8.6,7,In Relationship,2,5
+S440,16,Other,Graduate,Canada,4.2,TikTok,Yes,8,6,Single,3,7
+S441,16,Female,Undergraduate,Spain,4,Instagram,Yes,7.9,6,Single,3,7
+S442,16,Other,Graduate,Denmark,2.8,Facebook,No,9,8,In Relationship,2,4
+S443,16,Female,Undergraduate,Ireland,3.7,TikTok,Yes,8.2,7,Single,3,6
+S444,17,Male,Graduate,India,7,WhatsApp,Yes,5.3,5,In Relationship,4,8
+S445,15,Female,Undergraduate,Switzerland,2.7,Instagram,No,9.1,8,Single,2,4
+S446,17,Male,Graduate,Turkey,4.3,Instagram,Yes,7.9,6,Single,3,7
+S447,15,Female,Undergraduate,USA,8,TikTok,Yes,4.3,5,In Relationship,4,9
+S448,17,Other,Graduate,Mexico,6.8,WhatsApp,Yes,5.4,6,Single,3,7
+S449,16,Other,Undergraduate,France,3.3,Instagram,No,8.7,7,In Relationship,2,5
+S450,15,Male,Graduate,Canada,4.1,Instagram,Yes,8.1,6,Single,3,7
+S451,15,Male,Undergraduate,Spain,3.9,TikTok,Yes,8,6,Single,3,7
+S452,17,Male,Graduate,Denmark,2.7,Facebook,No,9.1,8,In Relationship,2,4
+S453,17,Female,Undergraduate,Ireland,3.6,Instagram,Yes,8.3,7,Single,3,6
+S454,15,Female,Graduate,India,7.1,WhatsApp,Yes,5.2,5,In Relationship,4,8
+S455,17,Male,Undergraduate,Switzerland,2.6,Instagram,No,9.2,8,Single,2,4
+S456,17,Other,Graduate,Turkey,4.2,TikTok,Yes,8,6,Single,3,7
+S457,17,Female,Undergraduate,USA,8.1,Instagram,Yes,4.2,5,In Relationship,4,9
+S458,16,Female,Graduate,Mexico,6.9,WhatsApp,Yes,5.3,6,Single,3,7
+S459,16,Female,Undergraduate,France,3.2,Instagram,No,8.8,7,In Relationship,2,5
+S460,17,Male,Graduate,Canada,4,TikTok,Yes,8.2,6,Single,3,7
+S461,17,Male,Undergraduate,Spain,3.8,Instagram,Yes,8.1,6,Single,3,7
+S462,16,Male,Graduate,Denmark,2.6,Facebook,No,9.2,8,In Relationship,2,4
+S463,16,Male,Undergraduate,Ireland,3.5,TikTok,Yes,8.4,7,Single,3,6
+S464,15,Male,Graduate,India,7.2,WhatsApp,Yes,5.1,5,In Relationship,4,8
+S465,15,Other,Undergraduate,Switzerland,2.5,Instagram,No,9.3,8,Single,2,4
+S466,16,Other,Graduate,Turkey,4.1,Instagram,Yes,8.1,6,Single,3,7
+S467,17,Male,Undergraduate,USA,8.2,TikTok,Yes,4.1,5,In Relationship,4,9
+S468,17,Female,Graduate,Mexico,7,WhatsApp,Yes,5.2,6,Single,3,7
+S469,17,Male,Undergraduate,France,3.1,Instagram,No,8.9,7,In Relationship,2,5
+S470,17,Other,Graduate,Canada,3.9,Instagram,Yes,8.3,6,Single,3,7
+S471,15,Other,Undergraduate,Spain,3.7,TikTok,Yes,8.2,6,Single,3,7
+S472,16,Female,Graduate,Denmark,2.5,Facebook,No,9.3,8,In Relationship,2,4
+S473,17,Other,Undergraduate,Ireland,3.4,Instagram,Yes,8.5,7,Single,3,6
+S474,15,Male,Graduate,India,7.3,WhatsApp,Yes,5,5,In Relationship,4,8
+S475,17,Female,Undergraduate,Switzerland,2.4,Instagram,No,9.4,8,Single,2,4
+S476,16,Male,Graduate,Turkey,4,TikTok,Yes,8.2,6,Single,3,7
+S477,15,Male,Undergraduate,USA,8.3,Instagram,Yes,4,5,In Relationship,4,9
+S478,16,Female,Graduate,Mexico,7.1,WhatsApp,Yes,5.1,6,Single,3,7
+S479,16,Male,Undergraduate,France,3,Instagram,No,9,7,In Relationship,2,5
+S480,15,Other,Graduate,Canada,3.8,TikTok,Yes,8.4,6,Single,3,7
+S481,15,Male,Undergraduate,Spain,3.6,Instagram,Yes,8.3,6,Single,3,7
+S482,15,Female,Graduate,Denmark,2.4,Facebook,No,9.4,8,In Relationship,2,4
+S483,15,Female,Undergraduate,Ireland,3.3,TikTok,Yes,8.6,7,Single,3,6
+S484,15,Female,Graduate,India,7.4,WhatsApp,Yes,4.9,5,In Relationship,4,8
+S485,15,Male,Undergraduate,Switzerland,2.3,Instagram,No,9.5,8,Single,2,4
+S486,15,Female,Graduate,Turkey,3.9,Instagram,Yes,8.3,6,Single,3,7
+S487,17,Female,Undergraduate,USA,8.4,TikTok,Yes,3.9,5,In Relationship,4,9
+S488,16,Male,Graduate,Mexico,7.2,WhatsApp,Yes,5,6,Single,3,7
+S489,15,Other,Undergraduate,France,2.9,Instagram,No,9.1,7,In Relationship,2,5
+S490,17,Male,Graduate,Canada,3.7,Instagram,Yes,8.5,6,Single,3,7
+S491,17,Female,Undergraduate,Spain,3.5,TikTok,Yes,8.4,6,Single,3,7
+S492,17,Female,Graduate,Denmark,2.3,Facebook,No,9.5,8,In Relationship,2,4
+S493,16,Male,Undergraduate,Ireland,3.2,Instagram,Yes,8.7,7,Single,3,6
+S494,15,Other,Graduate,India,7.5,WhatsApp,Yes,4.8,5,In Relationship,4,8
+S495,17,Female,Undergraduate,Switzerland,2.2,Instagram,No,9.6,8,Single,2,4
+S496,16,Female,Graduate,Turkey,3.8,TikTok,Yes,8.4,6,Single,3,7
+S497,16,Female,Undergraduate,USA,8.5,Instagram,Yes,3.8,5,In Relationship,4,9
+S498,16,Male,Graduate,Mexico,7.3,WhatsApp,Yes,4.9,6,Single,3,7
+S499,17,Female,Undergraduate,France,2.8,Instagram,No,9.2,7,In Relationship,2,5
+S500,15,Other,Graduate,Canada,3.6,TikTok,Yes,8.6,6,Single,3,7
+S501,17,Female,Undergraduate,Brazil,6.2,WhatsApp,Yes,6.3,6,Single,3,7
+S502,17,Female,Graduate,China,4.5,WeChat,No,7.8,7,In Relationship,2,5
+S503,15,Other,Undergraduate,Netherlands,3.8,Instagram,No,8.2,8,Single,2,4
+S504,15,Female,Graduate,New Zealand,4.7,Instagram,Yes,7.5,7,In Relationship,3,6
+S505,15,Male,Undergraduate,Singapore,5.1,TikTok,Yes,7,6,Single,3,7
+S506,16,Male,Graduate,Malaysia,5.5,WhatsApp,Yes,6.8,6,Single,3,7
+S507,15,Male,Undergraduate,UAE,6.5,Instagram,Yes,6.5,5,In Relationship,4,8
+S508,17,Other,Graduate,Poland,4.2,Facebook,No,7.9,7,Single,2,5
+S509,15,Female,Undergraduate,India,6.8,WhatsApp,Yes,6,5,In Relationship,4,8
+S510,17,Male,Graduate,Canada,4.8,Instagram,Yes,7.4,7,Single,3,6
+S511,16,Other,Undergraduate,Brazil,6.1,Instagram,Yes,6.4,6,Single,3,7
+S512,17,Female,Graduate,China,4.4,WeChat,No,7.9,7,In Relationship,2,5
+S513,17,Other,Undergraduate,Netherlands,3.7,TikTok,No,8.3,8,Single,2,4
+S514,15,Male,Graduate,New Zealand,4.6,Instagram,Yes,7.6,7,In Relationship,3,6
+S515,15,Male,Undergraduate,Singapore,5.2,TikTok,Yes,6.9,6,Single,3,7
+S516,17,Male,Graduate,Malaysia,5.6,WhatsApp,Yes,6.7,6,Single,3,7
+S517,15,Other,Undergraduate,UAE,6.6,Instagram,Yes,6.4,5,In Relationship,4,8
+S518,16,Other,Graduate,Poland,4.1,Facebook,No,8,7,Single,2,5
+S519,16,Male,Undergraduate,India,6.9,WhatsApp,Yes,5.9,5,In Relationship,4,8
+S520,15,Other,Graduate,Canada,4.7,TikTok,Yes,7.5,7,Single,3,6
+S521,16,Male,Undergraduate,Brazil,6,WhatsApp,Yes,6.5,6,Single,3,7
+S522,15,Male,Graduate,China,4.3,WeChat,No,8,7,In Relationship,2,5
+S523,17,Female,Undergraduate,Netherlands,3.6,Instagram,No,8.4,8,Single,2,4
+S524,17,Other,Graduate,New Zealand,4.5,Facebook,Yes,7.7,7,In Relationship,3,6
+S525,16,Male,Undergraduate,Singapore,5.3,TikTok,Yes,6.8,6,Single,3,7
+S526,15,Male,Graduate,Malaysia,5.7,WhatsApp,Yes,6.6,6,Single,3,7
+S527,15,Other,Undergraduate,UAE,6.7,Instagram,Yes,6.3,5,In Relationship,4,8
+S528,16,Female,Graduate,Poland,4,Facebook,No,8.1,7,Single,2,5
+S529,17,Female,Undergraduate,India,7,WhatsApp,Yes,5.8,5,In Relationship,4,8
+S530,16,Male,Graduate,Canada,4.6,Instagram,Yes,7.6,7,Single,3,6
+S531,17,Other,Undergraduate,Brazil,5.9,TikTok,Yes,6.6,6,Single,3,7
+S532,15,Female,Graduate,China,4.2,WeChat,No,8.1,7,In Relationship,2,5
+S533,17,Other,Undergraduate,Netherlands,3.5,Instagram,No,8.5,8,Single,2,4
+S534,16,Other,Graduate,New Zealand,4.4,Facebook,Yes,7.8,7,In Relationship,3,6
+S535,15,Male,Undergraduate,Singapore,5.4,TikTok,Yes,6.7,6,Single,3,7
+S536,16,Female,Graduate,Malaysia,5.8,WhatsApp,Yes,6.5,6,Single,3,7
+S537,16,Male,Undergraduate,UAE,6.8,Instagram,Yes,6.2,5,In Relationship,4,8
+S538,17,Female,Graduate,Poland,3.9,Facebook,No,8.2,7,Single,2,5
+S539,16,Female,Undergraduate,India,7.1,WhatsApp,Yes,5.7,5,In Relationship,4,8
+S540,17,Female,Graduate,Canada,4.5,TikTok,Yes,7.7,7,Single,3,6
+S541,15,Female,Undergraduate,Brazil,5.8,WhatsApp,Yes,6.7,6,Single,3,7
+S542,17,Female,Graduate,China,4.1,WeChat,No,8.2,7,In Relationship,2,5
+S543,15,Other,Undergraduate,Netherlands,3.4,Instagram,No,8.6,8,Single,2,4
+S544,17,Male,Graduate,New Zealand,4.3,Instagram,Yes,7.9,7,In Relationship,3,6
+S545,16,Other,Undergraduate,Singapore,5.5,TikTok,Yes,6.6,6,Single,3,7
+S546,17,Female,Graduate,Malaysia,5.9,WhatsApp,Yes,6.4,6,Single,3,7
+S547,17,Male,Undergraduate,UAE,6.9,Instagram,Yes,6.1,5,In Relationship,4,8
+S548,15,Female,Graduate,Poland,3.8,Facebook,No,8.3,7,Single,2,5
+S549,16,Male,Undergraduate,India,7.2,WhatsApp,Yes,5.6,5,In Relationship,4,8
+S550,17,Other,Graduate,Canada,4.4,Instagram,Yes,7.8,7,Single,3,6
+S551,16,Male,Undergraduate,Brazil,5.7,TikTok,Yes,6.8,6,Single,3,7
+S552,17,Male,Graduate,China,4,WeChat,No,8.3,7,In Relationship,2,5
+S553,17,Male,Undergraduate,Netherlands,3.3,Instagram,No,8.7,8,Single,2,4
+S554,16,Male,Graduate,New Zealand,4.2,Facebook,Yes,8,7,In Relationship,3,6
+S555,17,Male,Undergraduate,Singapore,5.6,TikTok,Yes,6.5,6,Single,3,7
+S556,16,Female,Graduate,Malaysia,6,WhatsApp,Yes,6.3,6,Single,3,7
+S557,17,Male,Undergraduate,UAE,7,Instagram,Yes,6,5,In Relationship,4,8
+S558,15,Male,Graduate,Poland,3.7,Facebook,No,8.4,7,Single,2,5
+S559,16,Other,Undergraduate,India,7.3,WhatsApp,Yes,5.5,5,In Relationship,4,8
+S560,17,Male,Graduate,Canada,4.3,TikTok,Yes,7.9,7,Single,3,6
+S561,17,Other,Undergraduate,Brazil,5.6,WhatsApp,Yes,6.9,6,Single,3,7
+S562,15,Female,Graduate,China,3.9,WeChat,No,8.4,7,In Relationship,2,5
+S563,16,Male,Undergraduate,Netherlands,3.2,Instagram,No,8.8,8,Single,2,4
+S564,17,Other,Graduate,New Zealand,4.1,Instagram,Yes,8.1,7,In Relationship,3,6
+S565,15,Other,Undergraduate,Singapore,5.7,TikTok,Yes,6.4,6,Single,3,7
+S566,17,Female,Graduate,Malaysia,6.1,WhatsApp,Yes,6.2,6,Single,3,7
+S567,16,Male,Undergraduate,UAE,7.1,Instagram,Yes,5.9,5,In Relationship,4,8
+S568,17,Male,Graduate,Poland,3.6,Facebook,No,8.5,7,Single,2,5
+S569,17,Other,Undergraduate,India,7.4,WhatsApp,Yes,5.4,5,In Relationship,4,8
+S570,17,Male,Graduate,Canada,4.2,Instagram,Yes,8,7,Single,3,6
+S571,17,Other,Undergraduate,Spain,6.1,Instagram,Yes,7.2,5,Single,4,7
+S572,15,Male,Graduate,Denmark,3.8,Twitter,No,7.8,8,In Relationship,2,4
+S573,15,Other,Undergraduate,Ireland,5.5,TikTok,Yes,6.8,6,Single,4,8
+S574,16,Male,Graduate,India,7.2,Facebook,Yes,5.9,4,Single,5,9
+S575,15,Female,Undergraduate,Switzerland,4.2,Instagram,No,7.5,7,In Relationship,2,5
+S576,15,Male,Graduate,Turkey,6.8,TikTok,Yes,6.2,5,Single,4,8
+S577,16,Male,Undergraduate,USA,5.9,Instagram,Yes,6.7,6,In Relationship,3,7
+S578,15,Female,Graduate,Mexico,6.5,Facebook,Yes,6.1,5,Single,4,8
+S579,15,Male,Undergraduate,France,4.7,Twitter,No,7.4,7,Single,2,5
+S580,16,Female,Graduate,Canada,5.2,Instagram,Yes,7,6,In Relationship,3,6
+S581,16,Male,Undergraduate,UK,6.3,TikTok,Yes,6.4,5,Single,4,8
+S582,16,Other,Graduate,Italy,4.9,Facebook,No,7.3,7,In Relationship,2,5
+S583,17,Other,Undergraduate,Russia,6.7,Instagram,Yes,6,5,Single,4,8
+S584,17,Male,Graduate,China,5.8,WeChat,Yes,6.5,6,In Relationship,3,7
+S585,16,Male,Undergraduate,Japan,4.5,Twitter,No,7.6,8,Single,2,4
+S586,16,Male,Graduate,Poland,6.4,Facebook,Yes,6.3,5,Single,4,8
+S587,16,Other,Undergraduate,Finland,4.1,Instagram,No,7.7,7,In Relationship,2,5
+S588,17,Male,Graduate,Spain,6.6,TikTok,Yes,6.2,5,Single,4,8
+S589,17,Other,Undergraduate,Denmark,4.4,Instagram,No,7.4,7,In Relationship,2,5
+S590,15,Female,Graduate,Ireland,5.7,Twitter,Yes,6.8,6,Single,3,7
+S591,15,Other,Undergraduate,India,7,Instagram,Yes,5.8,4,Single,5,9
+S592,16,Other,Graduate,Switzerland,4.3,Facebook,No,7.5,7,In Relationship,2,5
+S593,17,Female,Undergraduate,Turkey,6.9,TikTok,Yes,6.1,5,Single,4,8
+S594,17,Other,Graduate,USA,5.6,Instagram,Yes,6.9,6,In Relationship,3,7
+S595,17,Male,Undergraduate,Mexico,6.2,Facebook,Yes,6.3,5,Single,4,8
+S596,16,Male,Undergraduate,France,5.8,Instagram,Yes,6.7,6,Single,3,7
+S597,15,Other,Graduate,Canada,4.9,TikTok,No,7.3,7,In Relationship,2,5
+S598,16,Male,Undergraduate,UK,6.4,Facebook,Yes,6.2,5,Single,4,8
+S599,15,Other,Graduate,Italy,5.1,Twitter,No,7.1,7,In Relationship,2,5
+S600,15,Male,Undergraduate,Russia,6.7,Instagram,Yes,6,4,Single,4,8
+S601,16,Male,Graduate,China,5.5,WeChat,Yes,6.8,6,In Relationship,3,7
+S602,15,Other,Undergraduate,Japan,4.3,Twitter,No,7.6,8,Single,2,4
+S603,15,Male,Graduate,Poland,6.2,Instagram,Yes,6.4,5,Single,4,8
+S604,17,Other,Undergraduate,Finland,4.5,Facebook,No,7.4,7,In Relationship,2,5
+S605,15,Male,Graduate,Spain,6.3,TikTok,Yes,6.3,5,Single,4,8
+S606,16,Male,Undergraduate,Denmark,4.7,Instagram,No,7.2,7,In Relationship,2,5
+S607,16,Female,Graduate,Ireland,5.9,Twitter,Yes,6.6,6,Single,3,7
+S608,15,Female,Undergraduate,India,7.1,Facebook,Yes,5.7,4,Single,5,9
+S609,17,Other,Graduate,Switzerland,4.4,Instagram,No,7.4,7,In Relationship,2,5
+S610,17,Female,Undergraduate,Turkey,6.6,TikTok,Yes,6.2,5,Single,4,8
+S611,15,Other,Graduate,USA,5.4,Instagram,Yes,6.9,6,In Relationship,3,7
+S612,15,Female,Undergraduate,Mexico,6.5,Facebook,Yes,6.1,5,Single,4,8
+S613,16,Male,Graduate,France,4.8,Twitter,No,7.3,7,In Relationship,2,5
+S614,15,Other,Undergraduate,Canada,5.7,Instagram,Yes,6.7,6,Single,3,7
+S615,17,Other,Graduate,UK,6.1,TikTok,Yes,6.4,5,Single,4,8
+S616,15,Male,Undergraduate,Italy,4.6,Facebook,No,7.2,7,In Relationship,2,5
+S617,16,Other,Graduate,Russia,6.8,Instagram,Yes,5.9,4,Single,5,9
+S618,16,Other,Undergraduate,China,5.6,WeChat,Yes,6.8,6,In Relationship,3,7
+S619,16,Female,Graduate,Japan,4.2,Twitter,No,7.5,8,Single,2,4
+S620,16,Other,Undergraduate,Poland,6.3,TikTok,Yes,6.3,5,Single,4,8
+S621,16,Male,Graduate,Finland,4.4,Instagram,No,7.4,7,In Relationship,2,5
+S622,15,Female,Undergraduate,Spain,6.5,Facebook,Yes,6.2,5,Single,4,8
+S623,15,Female,Graduate,Denmark,4.6,Twitter,No,7.3,7,In Relationship,2,5
+S624,15,Male,Undergraduate,Ireland,5.8,Instagram,Yes,6.6,6,Single,3,7
+S625,15,Male,Graduate,India,7,TikTok,Yes,5.8,4,Single,5,9
+S626,16,Female,Undergraduate,Switzerland,4.5,Facebook,No,7.3,7,In Relationship,2,5
+S627,17,Other,Graduate,Turkey,6.7,Instagram,Yes,6.1,5,Single,4,8
+S628,15,Female,Undergraduate,USA,5.5,Twitter,Yes,6.8,6,In Relationship,3,7
+S629,17,Male,Graduate,Mexico,6.4,Facebook,Yes,6.2,5,Single,4,8
+S630,15,Female,Undergraduate,France,4.7,Instagram,No,7.2,7,In Relationship,2,5
+S631,15,Male,Graduate,Canada,5.6,TikTok,Yes,6.7,6,Single,3,7
+S632,17,Female,Undergraduate,UK,6.2,Facebook,Yes,6.3,5,Single,4,8
+S633,16,Other,Graduate,Italy,4.8,Twitter,No,7.1,7,In Relationship,2,5
+S634,15,Female,Undergraduate,Russia,6.9,Instagram,Yes,5.9,4,Single,5,9
+S635,15,Female,Graduate,China,5.7,WeChat,Yes,6.7,6,In Relationship,3,7
+S636,15,Male,Undergraduate,Japan,4.4,Twitter,No,7.4,8,Single,2,4
+S637,17,Male,Graduate,Poland,6.1,TikTok,Yes,6.4,5,Single,4,8
+S638,16,Male,Undergraduate,Finland,4.3,Instagram,No,7.5,7,In Relationship,2,5
+S639,17,Female,Graduate,Spain,6.4,Facebook,Yes,6.2,5,Single,4,8
+S640,17,Other,Undergraduate,Denmark,4.5,Twitter,No,7.3,7,In Relationship,2,5
+S641,16,Male,Graduate,Ireland,5.9,Instagram,Yes,6.5,6,Single,3,7
+S642,17,Male,Undergraduate,India,7.2,TikTok,Yes,5.7,4,Single,5,9
+S643,16,Female,Graduate,Switzerland,4.6,Facebook,No,7.2,7,In Relationship,2,5
+S644,15,Male,Undergraduate,Turkey,6.8,Instagram,Yes,6,5,Single,4,8
+S645,16,Other,Graduate,USA,5.3,Twitter,Yes,6.8,6,In Relationship,3,7
+S646,15,Other,Graduate,Mexico,6.3,Facebook,Yes,6.2,5,Single,4,8
+S647,17,Male,Undergraduate,France,4.8,Instagram,No,7.1,7,In Relationship,2,5
+S648,17,Male,Graduate,Canada,5.7,TikTok,Yes,6.6,6,Single,3,7
+S649,15,Female,Undergraduate,UK,6.2,Twitter,Yes,6.3,5,Single,4,8
+S650,17,Other,Graduate,Italy,4.7,Facebook,No,7.2,7,In Relationship,2,5
+S651,16,Other,Undergraduate,Russia,6.8,Instagram,Yes,5.9,4,Single,5,9
+S652,15,Male,Graduate,China,5.6,WeChat,Yes,6.7,6,In Relationship,3,7
+S653,17,Female,Undergraduate,Japan,4.3,Twitter,No,7.5,8,Single,2,4
+S654,15,Other,Graduate,Poland,6.2,TikTok,Yes,6.3,5,Single,4,8
+S655,16,Other,Undergraduate,Finland,4.4,Instagram,No,7.4,7,In Relationship,2,5
+S656,16,Female,Graduate,Spain,6.5,Facebook,Yes,6.1,5,Single,4,8
+S657,17,Female,Undergraduate,Denmark,4.6,Twitter,No,7.3,7,In Relationship,2,5
+S658,16,Other,Graduate,Ireland,5.8,Instagram,Yes,6.6,6,Single,3,7
+S659,15,Other,Undergraduate,India,7.1,TikTok,Yes,5.8,4,Single,5,9
+S660,16,Female,Graduate,Switzerland,4.5,Facebook,No,7.3,7,In Relationship,2,5
+S661,15,Other,Undergraduate,Turkey,6.7,Instagram,Yes,6,5,Single,4,8
+S662,15,Male,Graduate,USA,5.4,Twitter,Yes,6.8,6,In Relationship,3,7
+S663,16,Male,Undergraduate,Mexico,6.4,TikTok,Yes,6.2,5,Single,4,8
+S664,17,Female,Graduate,France,4.7,Facebook,No,7.2,7,In Relationship,2,5
+S665,16,Female,Undergraduate,Canada,5.6,Instagram,Yes,6.7,6,Single,3,7
+S666,15,Female,Graduate,UK,6.3,Twitter,Yes,6.2,5,Single,4,8
+S667,15,Male,Undergraduate,Italy,4.8,TikTok,No,7.1,7,In Relationship,2,5
+S668,16,Other,Graduate,Russia,6.9,Instagram,Yes,5.9,4,Single,5,9
+S669,17,Male,Undergraduate,China,5.7,WeChat,Yes,6.7,6,In Relationship,3,7
+S670,17,Other,Graduate,Japan,4.4,Twitter,No,7.4,8,Single,2,4
+S671,15,Male,Undergraduate,Poland,6.1,Facebook,Yes,6.4,5,Single,4,8
+S672,15,Other,Graduate,Finland,4.3,Instagram,No,7.5,7,In Relationship,2,5
+S673,17,Male,Undergraduate,Spain,6.4,TikTok,Yes,6.2,5,Single,4,8
+S674,16,Female,Graduate,Denmark,4.5,Twitter,No,7.3,7,In Relationship,2,5
+S675,15,Male,Undergraduate,Ireland,5.9,Instagram,Yes,6.5,6,Single,3,7
+S676,15,Other,Graduate,India,7.2,Facebook,Yes,5.7,4,Single,5,9
+S677,17,Male,Undergraduate,Switzerland,4.6,TikTok,No,7.2,7,In Relationship,2,5
+S678,16,Male,Graduate,Turkey,6.8,Instagram,Yes,6,5,Single,4,8
+S679,17,Male,Undergraduate,USA,5.3,Twitter,Yes,6.8,6,In Relationship,3,7
+S680,16,Female,Graduate,Mexico,6.2,Facebook,Yes,6.3,5,Single,4,8
+S681,16,Male,Undergraduate,France,4.7,Instagram,No,7.2,7,In Relationship,2,5
+S682,16,Female,Graduate,Canada,5.8,TikTok,Yes,6.6,6,Single,3,7
+S683,15,Female,Undergraduate,UK,6.1,Twitter,Yes,6.4,5,Single,4,8
+S684,17,Male,Graduate,Italy,4.8,Facebook,No,7.1,7,In Relationship,2,5
+S685,17,Male,Undergraduate,Russia,6.7,Instagram,Yes,6,4,Single,5,9
+S686,16,Male,Graduate,China,5.5,WeChat,Yes,6.8,6,In Relationship,3,7
+S687,15,Other,Undergraduate,Japan,4.2,Twitter,No,7.5,8,Single,2,4
+S688,15,Male,Graduate,Poland,6.3,TikTok,Yes,6.2,5,Single,4,8
+S689,17,Female,Undergraduate,Finland,4.4,Instagram,No,7.4,7,In Relationship,2,5
+S690,15,Male,Graduate,Spain,6.5,Facebook,Yes,6.1,5,Single,4,8
+S691,15,Other,Undergraduate,Denmark,4.6,Twitter,No,7.3,7,In Relationship,2,5
+S692,16,Male,Graduate,Ireland,5.9,Instagram,Yes,6.5,6,Single,3,7
+S693,15,Other,Undergraduate,India,7,TikTok,Yes,5.8,4,Single,5,9
+S694,16,Other,Graduate,Switzerland,4.5,Facebook,No,7.3,7,In Relationship,2,5
+S695,17,Male,Undergraduate,Turkey,6.6,Instagram,Yes,6.1,5,Single,4,8
+S696,15,Female,Graduate,USA,5.5,Twitter,Yes,6.7,6,In Relationship,3,7
+S697,17,Other,Undergraduate,Mexico,6.3,TikTok,Yes,6.2,5,Single,4,8
+S698,17,Male,Graduate,France,4.8,Facebook,No,7.1,7,In Relationship,2,5
+S699,15,Male,Undergraduate,Canada,5.7,Instagram,Yes,6.6,6,Single,3,7
+S700,15,Female,Graduate,UK,6.2,Twitter,Yes,6.3,5,Single,4,8
+S701,17,Other,Undergraduate,Italy,4.7,TikTok,No,7.2,7,In Relationship,2,5
+S702,15,Other,Graduate,Russia,6.8,Instagram,Yes,5.9,4,Single,5,9
+S703,16,Male,Undergraduate,China,5.6,WeChat,Yes,6.7,6,In Relationship,3,7
+S704,16,Male,Graduate,Japan,4.3,Twitter,No,7.5,8,Single,2,4
+S705,15,Female,Undergraduate,Poland,6.2,Facebook,Yes,6.3,5,Single,4,8
+S706,17,Female,Graduate,Brazil,2.2,Facebook,Yes,8,6,Complicated,3,6
+S707,15,Other,Undergraduate,China,4.4,Snapchat,No,6,6,In Relationship,3,5
+S708,15,Other,Graduate,France,4.2,LinkedIn,Yes,6.5,8,In Relationship,1,3
+S709,17,Male,Undergraduate,Canada,4.3,YouTube,Yes,7,7,Single,2,3
+S710,17,Other,Graduate,Bangladesh,6.7,YouTube,No,6.2,5,In Relationship,3,7
+S711,16,Female,Undergraduate,Spain,2.3,Twitter,Yes,5.8,8,Complicated,3,3
+S712,17,Female,Graduate,Spain,3.2,LinkedIn,Yes,7.2,6,In Relationship,4,3
+S713,16,Male,Undergraduate,Germany,3.5,LinkedIn,No,5.5,5,Single,2,5
+S714,17,Female,Graduate,Canada,6.6,Instagram,Yes,6.8,6,Complicated,3,6
+S715,15,Female,Undergraduate,Germany,3.5,Snapchat,Yes,6,7,Complicated,3,3
+S716,16,Female,Graduate,Japan,5.6,Facebook,No,7.8,6,In Relationship,3,2
+S717,16,Female,Undergraduate,Russia,5.6,Instagram,Yes,5.7,6,Single,2,5
+S718,16,Male,Graduate,Australia,3.7,TikTok,Yes,6.7,8,In Relationship,3,4
+S719,15,Male,Undergraduate,Italy,2.5,Facebook,No,5.9,7,Complicated,3,7
+S720,15,Other,Graduate,Brazil,5,Facebook,Yes,5.5,5,Complicated,4,3
+S721,15,Female,Undergraduate,South Korea,4.7,Twitter,Yes,7.3,8,In Relationship,2,7
+S722,15,Other,Graduate,India,4.4,LinkedIn,No,5.8,6,Single,3,7
+S723,15,Male,Undergraduate,Japan,2.9,Snapchat,Yes,5.4,5,Complicated,3,7
+S724,16,Male,Graduate,Spain,4.8,LinkedIn,Yes,6.9,6,Complicated,1,2
+S725,15,Male,Undergraduate,Germany,3.4,Twitter,No,5.2,7,In Relationship,2,4
+S726,16,Male,Graduate,Sweden,7.2,TikTok,Yes,6.6,6,Complicated,3,4
+S727,15,Male,Undergraduate,Italy,6.5,LinkedIn,Yes,5.9,6,Complicated,4,7
+S728,17,Male,Graduate,France,5.1,Snapchat,Yes,7.4,8,Complicated,2,7
+S729,16,Male,Undergraduate,Germany,6.7,Facebook,No,5.3,7,In Relationship,4,6
+S730,17,Female,Graduate,South Korea,2.3,Snapchat,Yes,6.7,5,Single,3,4
+S731,16,Other,Undergraduate,Japan,5,LinkedIn,Yes,5.7,8,Complicated,4,7
+S732,17,Male,Graduate,Australia,6.9,Facebook,No,5.4,6,Single,4,3
+S733,15,Female,Undergraduate,India,7.7,Twitter,Yes,7.2,5,Single,1,6
+S734,15,Female,Graduate,France,6,Twitter,Yes,5.8,6,In Relationship,1,7
+S735,15,Other,Undergraduate,Japan,6.2,Twitter,No,5.5,7,In Relationship,4,3
+S736,16,Male,Graduate,India,2.7,LinkedIn,Yes,6.8,6,In Relationship,2,7
+S737,17,Other,Undergraduate,Germany,2.1,TikTok,Yes,5.1,6,Complicated,2,4
+S738,15,Male,Graduate,India,2.7,YouTube,No,6.5,8,Single,4,3
+S739,17,Female,Undergraduate,India,5.4,Snapchat,Yes,5.8,7,Complicated,1,6
+S740,17,Female,Graduate,Brazil,5.1,Instagram,Yes,7.3,5,Single,3,3
+S741,15,Female,Undergraduate,India,3.7,Snapchat,No,5.4,8,Complicated,3,5
+S742,15,Female,Graduate,Spain,2.3,LinkedIn,Yes,6.6,6,Complicated,3,4
+S743,17,Other,Undergraduate,China,5.1,Snapchat,Yes,5.7,5,Complicated,3,3
+S744,15,Male,Graduate,UK,7.5,Twitter,No,5.3,6,Single,4,2
+S745,15,Male,Undergraduate,France,2.5,Snapchat,Yes,7.1,7,In Relationship,3,6
+S746,15,Other,Graduate,Australia,3.1,Twitter,Yes,5.9,6,Single,4,7
+S747,16,Male,Undergraduate,Canada,4.2,Instagram,No,5.6,6,Single,3,4
+S748,17,Female,Graduate,China,5.7,Snapchat,Yes,6.7,8,Single,2,4
+S749,17,Male,Undergraduate,Bangladesh,3,TikTok,Yes,5.2,7,In Relationship,4,3
+S750,16,Female,Graduate,France,3.5,LinkedIn,No,6.4,5,Complicated,1,2
+S751,17,Other,Undergraduate,Italy,6.1,Snapchat,Yes,5.8,8,Single,2,6
+S752,15,Male,Graduate,France,3.9,YouTube,Yes,7.2,6,Single,2,2
+S753,17,Other,Undergraduate,Sweden,3.2,Twitter,No,5.5,5,In Relationship,4,4
+S754,15,Male,Graduate,Russia,2.8,Facebook,Yes,6.5,6,In Relationship,4,4
+S755,16,Female,Undergraduate,Bangladesh,6.9,Twitter,Yes,5.6,7,Complicated,2,6
+S756,15,Other,Graduate,USA,6.4,Facebook,No,5.2,6,Single,4,3
+S757,17,Male,Undergraduate,Canada,2.6,TikTok,Yes,7,6,In Relationship,3,6
+S758,17,Female,Graduate,Canada,4.3,Instagram,Yes,5.9,8,Single,3,3
+S759,17,Other,Undergraduate,India,2.2,TikTok,No,5.7,7,Single,4,3
+S760,16,Other,Graduate,India,6.2,Instagram,Yes,7.1,5,In Relationship,4,4
+S761,16,Male,Undergraduate,UK,6,Facebook,Yes,5.6,8,Complicated,3,3
+S762,17,Male,Graduate,Sweden,3.2,LinkedIn,No,6,6,Complicated,1,6
+S763,15,Male,Undergraduate,Germany,4.2,YouTube,Yes,5.2,5,Single,3,3
+S764,16,Female,Graduate,Japan,3.7,TikTok,Yes,7.4,6,Single,1,4
+S765,17,Male,Undergraduate,UK,4.2,TikTok,No,5.8,7,Single,2,4
+S766,17,Other,Graduate,USA,5.1,LinkedIn,Yes,6.5,6,In Relationship,3,3
+S767,16,Other,Undergraduate,Germany,6.9,Instagram,Yes,5.4,6,Complicated,1,4
+S768,16,Male,Graduate,Russia,7.5,YouTube,No,7.2,7,Single,3,6
+S769,16,Male,Undergraduate,Sweden,5.3,Instagram,Yes,5.9,8,Complicated,1,3
+S770,15,Other,Graduate,Spain,7.5,YouTube,Yes,5.5,7,In Relationship,1,4
+S771,15,Female,Undergraduate,Bangladesh,4.2,TikTok,No,6.8,6,Complicated,1,2
+S772,17,Male,Graduate,Canada,4.2,Twitter,Yes,5.7,6,Single,3,2
+S773,16,Male,Undergraduate,UK,3,YouTube,Yes,5.3,5,Complicated,1,5
+S774,15,Other,Graduate,Spain,2.4,LinkedIn,No,7.3,7,Complicated,3,6
+S775,16,Male,Undergraduate,Canada,5,Twitter,Yes,5.8,5,Complicated,4,6
+S776,17,Female,Graduate,Canada,3.4,Instagram,Yes,5.4,7,In Relationship,3,2
+S777,15,Other,Undergraduate,UK,3.4,YouTube,No,7,6,Complicated,2,5
+S778,15,Male,Graduate,Australia,5.1,Facebook,Yes,5.9,7,Single,1,5
+S779,15,Other,Undergraduate,Canada,7.3,TikTok,Yes,5.2,8,In Relationship,1,4
+S780,17,Male,Graduate,Japan,5.8,Instagram,No,7.1,7,In Relationship,4,3
+S781,16,Male,Undergraduate,Russia,4.7,Facebook,Yes,5.7,6,Single,1,7
+S782,15,Male,Graduate,Germany,2.4,YouTube,Yes,6.6,6,In Relationship,1,7
+S783,17,Female,Undergraduate,USA,2.8,Snapchat,No,7.2,5,In Relationship,1,7
+S784,16,Female,Graduate,India,6.4,TikTok,Yes,5.3,7,Single,2,3
+S785,17,Other,Undergraduate,USA,7.3,Facebook,Yes,5.8,5,Single,2,7
+S786,16,Male,Graduate,South Korea,3.2,Facebook,No,5.5,7,In Relationship,4,2
+S787,17,Male,Undergraduate,South Korea,6,Snapchat,Yes,7.3,6,Complicated,3,4
+S788,16,Female,Graduate,Germany,4.1,YouTube,Yes,6,7,Single,1,7
+S789,15,Male,Undergraduate,Sweden,6.7,Facebook,Yes,5.2,8,In Relationship,3,7
+S790,16,Female,Graduate,Canada,7.1,LinkedIn,No,7,7,Complicated,1,7
+S791,17,Male,Undergraduate,Mexico,6,Facebook,No,5.8,6,Complicated,4,4
+S792,17,Other,Graduate,USA,7.2,Snapchat,No,6.5,6,Single,2,4
+S793,16,Male,Undergraduate,Brazil,5.4,LinkedIn,Yes,5.4,5,In Relationship,2,3
+S794,15,Male,Graduate,Canada,6.3,YouTube,Yes,7.4,7,Single,3,2
+S795,15,Female,Undergraduate,Australia,6.6,Instagram,No,5.7,5,In Relationship,3,3
+S796,16,Male,Graduate,Italy,3.7,Facebook,Yes,5.3,7,Complicated,3,7
+S797,16,Male,Undergraduate,India,2.5,Facebook,Yes,7.1,6,In Relationship,3,2
+S798,17,Female,Graduate,Germany,6.1,Instagram,No,5.9,7,Complicated,3,3
+S799,15,Other,Undergraduate,Mexico,4.9,Twitter,No,5.5,8,Complicated,3,3
+S800,16,Other,Graduate,Spain,5.8,Twitter,No,5.2,7,In Relationship,2,3
+S801,15,Female,Undergraduate,Russia,3,Facebook,Yes,7.3,6,In Relationship,3,4
+S802,16,Female,Graduate,China,6.3,Twitter,Yes,5.8,6,Single,1,3
+S803,16,Female,Undergraduate,South Korea,2.3,Instagram,No,5.4,5,In Relationship,2,5
+S804,15,Female,Graduate,USA,4.9,Twitter,Yes,7,7,Single,1,6
+S805,16,Female,Undergraduate,Australia,2.7,Instagram,Yes,5.7,5,In Relationship,1,5
+S806,16,Other,Graduate,Japan,7,YouTube,No,6.6,7,In Relationship,1,7
+S807,17,Other,Undergraduate,Japan,7,Twitter,No,5.5,6,Complicated,3,2
+S808,16,Female,Graduate,Canada,4.1,TikTok,No,7.2,7,In Relationship,2,2
+S809,16,Male,Undergraduate,Bangladesh,6.7,Snapchat,Yes,5.8,8,Complicated,3,5
+S810,16,Female,Graduate,Mexico,5,Facebook,Yes,6.2,7,In Relationship,2,6
+S811,17,Male,Undergraduate,Sweden,3.8,TikTok,No,5.9,6,Single,4,7
+S812,15,Female,Graduate,Brazil,5.2,YouTube,Yes,7.1,6,Single,4,2
+S813,17,Female,Undergraduate,India,3.2,TikTok,Yes,6,5,Complicated,4,2
+S814,17,Other,Graduate,Canada,4.4,TikTok,No,6.3,7,Complicated,4,5
+S815,15,Male,Undergraduate,UK,4.2,Instagram,No,7.2,5,Single,1,5
+S816,17,Male,Graduate,Canada,6.7,YouTube,No,5.8,7,In Relationship,3,3
+S817,15,Other,Undergraduate,USA,7.1,YouTube,Yes,6.1,6,Complicated,4,2
+S818,17,Other,Graduate,India,2.6,Twitter,Yes,7.3,7,In Relationship,3,2
+S819,15,Other,Undergraduate,Italy,2.3,Facebook,No,6.2,8,Complicated,1,2
+S820,16,Other,Graduate,Bangladesh,6.3,Snapchat,Yes,5.9,7,Single,1,4
+S821,17,Male,Undergraduate,Sweden,6.2,Twitter,Yes,7.4,6,In Relationship,1,5
+S822,17,Male,Graduate,Brazil,4.3,Snapchat,No,6.3,6,In Relationship,3,5
+S823,17,Female,Undergraduate,USA,4.1,TikTok,No,5.8,5,Single,3,7
+S824,17,Female,Graduate,UK,7.8,TikTok,No,7.5,7,Single,1,6
+S825,16,Other,Undergraduate,UK,6.3,Facebook,Yes,6.4,5,Complicated,1,5
+S826,17,Other,Graduate,South Korea,5.3,Facebook,Yes,5.7,7,Single,4,6
+S827,16,Other,Undergraduate,Mexico,2.5,LinkedIn,No,7.6,6,In Relationship,4,7
+S828,16,Female,Graduate,Mexico,5.9,Twitter,Yes,6.5,7,Complicated,1,5
+S829,16,Female,Undergraduate,France,2.9,Instagram,Yes,5.6,8,Complicated,4,2
+S830,16,Female,Graduate,Russia,7.7,Facebook,No,7.7,7,Complicated,2,7
+S831,15,Female,Undergraduate,India,5.5,Twitter,No,6.6,6,Single,2,3
+S832,15,Female,Graduate,Brazil,4.3,Snapchat,No,5.5,6,In Relationship,4,2
+S833,17,Female,Undergraduate,Mexico,7.4,TikTok,Yes,7.8,5,Single,3,5
+S834,15,Female,Graduate,France,3.9,LinkedIn,Yes,6.7,7,Single,3,4
+S835,15,Other,Undergraduate,Canada,3.1,Facebook,No,5.4,5,Single,4,7
+S836,17,Other,Graduate,Mexico,4.3,YouTube,Yes,7.9,7,Single,3,3
+S837,17,Other,Undergraduate,Bangladesh,3.5,LinkedIn,Yes,6.8,5,In Relationship,2,7
+S838,17,Other,Graduate,Bangladesh,4.2,Facebook,No,5.3,8,Complicated,4,2
+S839,15,Female,Undergraduate,Mexico,2.6,Snapchat,No,8,6,Single,3,2
+S840,15,Male,Graduate,USA,2.9,Twitter,No,6.9,4,Single,3,2
+S841,17,Female,Undergraduate,Canada,5.5,TikTok,Yes,5.2,7,Complicated,1,6
+S842,16,Male,Graduate,USA,4.7,Instagram,Yes,8.1,5,In Relationship,3,5
+S843,17,Other,Undergraduate,Germany,5.2,Facebook,No,7,6,Single,1,7
+S844,16,Female,Graduate,South Korea,2.6,TikTok,Yes,5.1,5,In Relationship,3,6
+S845,16,Other,Undergraduate,Mexico,3.3,TikTok,Yes,8.2,7,In Relationship,1,6
+S846,17,Female,Graduate,China,7,Instagram,No,7.1,6,Single,2,7
+S847,17,Other,Undergraduate,USA,5,Twitter,No,5,5,Single,1,3
+S848,17,Male,Graduate,Brazil,2.9,Facebook,No,8.3,7,Single,2,2
+S849,15,Male,Undergraduate,Spain,4.4,Facebook,Yes,7.2,5,Single,1,3
+S850,16,Male,Graduate,South Korea,2.3,Snapchat,Yes,4.9,6,Complicated,4,5
+S851,15,Female,Undergraduate,India,7.4,LinkedIn,No,8.4,8,Single,1,2
+S852,15,Male,Graduate,Italy,4.7,LinkedIn,Yes,7.3,5,Complicated,1,6
+S853,17,Female,Undergraduate,France,6.2,TikTok,Yes,4.8,7,Single,1,2
+S854,15,Male,Graduate,Bangladesh,3,Twitter,No,8.5,5,In Relationship,4,6
+S855,17,Male,Undergraduate,France,2.3,Snapchat,No,7.4,7,In Relationship,2,5
+S856,16,Female,Graduate,UK,2.6,TikTok,No,4.7,6,In Relationship,2,5
+S857,17,Female,Undergraduate,Sweden,6.7,YouTube,Yes,8.6,4,Complicated,3,4
+S858,15,Male,Graduate,UK,5.9,TikTok,Yes,7.5,7,Complicated,4,2
+S859,15,Female,Undergraduate,Japan,5.6,YouTube,No,4.6,5,In Relationship,2,6
+S860,17,Male,Graduate,Mexico,5.9,Instagram,Yes,6.1,6,Complicated,4,6
+S861,17,Female,Undergraduate,Mexico,5.4,TikTok,Yes,7.2,5,Single,2,5
+S862,15,Other,Graduate,Russia,6.7,Twitter,No,5.9,6,In Relationship,1,4
+S863,16,Other,Undergraduate,Germany,4.7,Snapchat,No,6.3,7,In Relationship,4,7
+S864,16,Other,Graduate,Canada,5,TikTok,No,7,5,In Relationship,2,4
+S865,17,Other,Undergraduate,Japan,3.1,LinkedIn,Yes,6,7,In Relationship,4,4
+S866,16,Other,Graduate,Mexico,3.2,YouTube,Yes,6.4,4,Single,4,2
+S867,15,Male,Undergraduate,UK,5.2,TikTok,No,7.1,6,Single,3,5
+S868,17,Other,Graduate,Canada,3,LinkedIn,Yes,5.8,8,Single,2,4
+S869,15,Other,Undergraduate,Spain,7.4,Facebook,Yes,6.5,5,Single,4,5
+S870,15,Other,Graduate,Germany,3.2,Instagram,No,7.3,7,Single,4,4
+S871,16,Other,Undergraduate,Russia,3.6,TikTok,No,5.7,5,Single,4,4
+S872,17,Female,Graduate,USA,7.3,Twitter,No,6.6,7,Complicated,3,7
+S873,17,Male,Undergraduate,France,6.8,Snapchat,Yes,7.4,6,In Relationship,1,7
+S874,16,Other,Graduate,China,3.2,Snapchat,Yes,5.6,4,Single,4,5
+S875,15,Other,Undergraduate,Russia,7.2,Twitter,No,6.7,7,Single,1,2
+S876,15,Other,Graduate,Germany,2.5,TikTok,Yes,7.5,5,Complicated,2,5
+S877,15,Male,Undergraduate,Italy,6.8,Snapchat,Yes,5.5,6,In Relationship,1,3
+S878,15,Female,Graduate,Germany,4.3,Snapchat,No,6.8,5,Single,3,6
+S879,17,Male,Undergraduate,Mexico,5.3,Instagram,No,7.6,7,In Relationship,4,3
+S880,17,Female,Graduate,Spain,5.7,TikTok,No,5.4,6,Complicated,1,6
+S881,16,Other,Undergraduate,China,2.5,Twitter,Yes,6.9,5,Complicated,1,3
+S882,16,Other,Graduate,Germany,4.3,Instagram,Yes,7.7,7,Single,2,6
+S883,17,Male,Undergraduate,Japan,7.6,LinkedIn,No,5.3,4,Single,1,7
+S884,17,Male,Graduate,Japan,4.2,Instagram,Yes,7,6,Single,1,3
+S885,15,Female,Undergraduate,Russia,4.9,Snapchat,Yes,7.8,8,Single,4,2
+S886,15,Female,Graduate,Russia,4.9,LinkedIn,No,5.2,5,Complicated,3,4
+S887,16,Male,Undergraduate,UK,2.6,Instagram,No,7.1,7,Complicated,1,2
+S888,17,Female,Graduate,Italy,2.1,Instagram,Yes,7.9,5,Single,3,2
+S889,16,Male,Undergraduate,India,4.3,Instagram,No,5.1,7,Single,2,2
+S890,17,Female,Graduate,South Korea,4.6,Facebook,Yes,7.2,6,Single,2,7
+S891,15,Male,Undergraduate,Mexico,3.1,Instagram,Yes,8,4,Single,2,5
+S892,16,Male,Graduate,Australia,7.6,Instagram,No,5,7,Single,1,2
+S893,16,Male,Undergraduate,Spain,3.7,YouTube,Yes,7.3,5,In Relationship,4,2
+S894,17,Female,Graduate,Spain,3.7,TikTok,Yes,8.1,6,In Relationship,1,6
+S895,15,Female,Undergraduate,Spain,2.4,Twitter,Yes,4.9,5,In Relationship,2,6
+S896,16,Female,Graduate,UK,5.9,Twitter,No,7.4,7,Single,4,2
+S897,15,Male,Undergraduate,Sweden,6.6,TikTok,Yes,8.2,6,In Relationship,2,2
+S898,16,Female,Graduate,Spain,6,Twitter,Yes,4.8,5,Complicated,3,4
+S899,15,Female,Undergraduate,India,6.6,Instagram,No,7.5,7,Single,3,2
+S900,17,Male,Graduate,Germany,4.9,YouTube,Yes,8.3,4,In Relationship,3,3
+S901,16,Other,Undergraduate,Bangladesh,4.7,Facebook,Yes,4.7,6,Single,4,3
+S902,16,Male,Graduate,India,4.5,Instagram,No,7.6,8,In Relationship,3,2
+S903,15,Female,Undergraduate,USA,7.7,Facebook,Yes,8.4,5,Single,3,7
+S904,15,Male,Graduate,Sweden,2.4,YouTube,Yes,4.6,7,In Relationship,1,4
+S905,16,Other,Undergraduate,Brazil,6.9,Snapchat,Yes,7.7,5,Complicated,2,6
+S906,17,Male,Graduate,Russia,6.9,Snapchat,No,8.5,7,Complicated,2,7
+S907,15,Female,Undergraduate,China,5,Snapchat,Yes,4.5,6,Single,1,2
+S908,15,Other,Graduate,Brazil,3.5,YouTube,Yes,7.8,4,Complicated,3,3
+S909,15,Female,Undergraduate,Germany,5.1,Instagram,No,8.6,7,Single,3,2
+S910,16,Other,Graduate,Germany,3.7,YouTube,Yes,4.4,5,Single,2,2
+S911,16,Other,Undergraduate,Australia,7.9,Twitter,Yes,7.9,6,Complicated,1,5
+S912,16,Male,Graduate,Italy,2.3,LinkedIn,No,8.7,5,In Relationship,1,6
+S913,16,Male,Undergraduate,France,4.7,Snapchat,Yes,4.3,7,Complicated,3,3
+S914,17,Female,Graduate,Italy,3.6,YouTube,Yes,8,6,In Relationship,3,3
+S915,17,Male,Undergraduate,Japan,4,Instagram,Yes,8.8,5,In Relationship,1,4
+S916,16,Male,Graduate,Japan,2.2,Snapchat,No,4.2,7,Complicated,2,4
+S917,17,Other,Undergraduate,Spain,3.2,Instagram,Yes,8.1,4,Single,4,4
+S918,15,Male,Graduate,Mexico,5,Instagram,Yes,8.9,6,In Relationship,1,4
+S919,15,Other,Undergraduate,Sweden,2.7,YouTube,No,4.1,8,Complicated,1,6
+S920,15,Other,Graduate,Japan,2.9,Snapchat,Yes,6,5,Complicated,1,5
+S921,16,Other,Undergraduate,France,3.6,Snapchat,Yes,6.5,7,Complicated,2,7
+S922,15,Female,Graduate,Brazil,4.9,TikTok,No,7.5,5,Complicated,4,2
+S923,17,Female,Undergraduate,Canada,5.9,LinkedIn,Yes,7.8,7,Complicated,4,5
+S924,16,Female,Graduate,China,5.5,Snapchat,Yes,7.9,6,Single,3,7
+S925,17,Other,Undergraduate,Italy,2.5,Twitter,Yes,6.8,4,In Relationship,1,3
+S926,15,Female,Graduate,Russia,7,Snapchat,No,6.5,7,Single,2,4
+S927,15,Female,Undergraduate,Brazil,7.3,Twitter,Yes,7.2,5,Complicated,1,4
+S928,15,Male,Graduate,South Korea,6.8,Snapchat,Yes,5.8,6,In Relationship,1,4
+S929,16,Female,Undergraduate,Russia,6.6,YouTube,No,6.7,5,In Relationship,1,7
+S930,17,Female,Graduate,Japan,5.4,YouTube,Yes,7.4,7,In Relationship,4,7
+S931,16,Other,Undergraduate,Germany,2.6,YouTube,Yes,7.9,6,Complicated,1,7
+S932,16,Other,Graduate,Japan,3.9,Snapchat,No,8,5,Complicated,1,3
+S933,15,Other,Undergraduate,China,4.3,Instagram,Yes,6.5,7,Complicated,2,5
+S934,16,Other,Graduate,Australia,3,LinkedIn,Yes,6.8,4,Single,4,3
+S935,16,Other,Undergraduate,USA,3.5,Twitter,Yes,7.4,6,In Relationship,3,6
+S936,15,Other,Graduate,Russia,4.4,YouTube,No,5.9,8,Single,3,6
+S937,16,Female,Undergraduate,Mexico,7.2,Instagram,Yes,6.6,5,Complicated,4,6
+S938,15,Other,Graduate,Canada,5.6,LinkedIn,Yes,7.3,7,In Relationship,2,5
+S939,15,Other,Undergraduate,UK,7.3,YouTube,No,7.7,5,Complicated,2,7
+S940,15,Male,Graduate,India,2.7,Facebook,Yes,7.8,7,Complicated,2,5
+S941,15,Female,Undergraduate,South Korea,3.5,Twitter,Yes,6.7,6,Complicated,2,6
+S942,16,Female,Graduate,China,4.7,Facebook,No,6.6,4,Complicated,3,2
+S943,15,Female,Undergraduate,France,6.2,Instagram,Yes,7.3,7,Complicated,1,2
+S944,15,Other,Graduate,Sweden,6.1,LinkedIn,Yes,5.7,5,Complicated,4,2
+S945,16,Other,Undergraduate,Italy,6.4,Facebook,Yes,6.4,6,Single,3,7
+S946,16,Other,Graduate,Russia,3.5,Instagram,No,7.2,5,In Relationship,3,7
+S947,17,Male,Undergraduate,Sweden,7.3,TikTok,Yes,7.8,7,Complicated,4,3
+S948,16,Other,Graduate,Russia,2.9,YouTube,Yes,8.1,6,Single,2,7
+S949,16,Male,Undergraduate,Australia,7.8,Facebook,No,6.6,5,Complicated,3,3
+S950,17,Female,Graduate,France,6.5,LinkedIn,Yes,6.9,7,Single,1,4
+S951,16,Other,Undergraduate,USA,5.5,Snapchat,Yes,7.5,4,In Relationship,3,4
+S952,16,Male,Graduate,Australia,6.8,Instagram,No,5.8,6,Complicated,4,5
+S953,16,Male,Undergraduate,Australia,5.3,Facebook,Yes,6.5,8,Complicated,3,2
+S954,16,Other,Graduate,Germany,2.9,Snapchat,Yes,7.4,5,Complicated,2,5
+S955,17,Female,Undergraduate,Canada,4.3,Snapchat,Yes,7.6,7,In Relationship,4,7
+S956,16,Female,Graduate,India,6.1,TikTok,No,8.2,5,In Relationship,1,6
+S957,16,Female,Undergraduate,South Korea,2.3,Snapchat,Yes,6.8,7,In Relationship,4,4
+S958,17,Male,Graduate,Spain,7.2,YouTube,Yes,6.7,6,In Relationship,3,6
+S959,15,Male,Undergraduate,Australia,6.3,Facebook,No,7.6,4,In Relationship,4,3
+S960,17,Male,Graduate,Italy,5.1,Snapchat,Yes,5.6,7,Complicated,4,4
+S961,15,Male,Undergraduate,Canada,6.8,YouTube,Yes,6.3,5,Single,2,6
+S962,17,Female,Graduate,South Korea,3.6,YouTube,No,7.5,6,In Relationship,4,4
+S963,17,Other,Undergraduate,UK,2.8,Instagram,Yes,7.7,5,Single,1,7
+S964,16,Male,Graduate,Canada,3.4,Facebook,Yes,8.3,7,Single,4,5
+S965,15,Male,Undergraduate,Canada,2.8,Twitter,Yes,6.9,6,Complicated,2,6
+S966,16,Female,Graduate,Bangladesh,3.1,TikTok,No,7,5,Complicated,2,7
+S967,15,Other,Undergraduate,South Korea,3.9,YouTube,Yes,7.7,7,Complicated,1,3
+S968,17,Other,Graduate,Canada,2.6,Twitter,Yes,5.7,4,In Relationship,4,4
+S969,17,Female,Undergraduate,Brazil,4.4,Facebook,No,6.4,6,Complicated,2,6
+S970,15,Female,Graduate,USA,5.6,Snapchat,Yes,7.3,8,In Relationship,4,6
+S971,16,Other,Undergraduate,France,4.5,Instagram,Yes,7.8,5,In Relationship,2,6
+S972,16,Male,Graduate,Germany,6.2,TikTok,No,8.4,,Single,1,3
+S973,16,Other,Undergraduate,China,7.1,Twitter,Yes,6.7,,Complicated,4,6
+S974,16,Female,Graduate,Sweden,3.6,Facebook,Yes,7.1,,In Relationship,4,4
+S975,17,Male,Undergraduate,Sweden,4.3,Facebook,Yes,7.8,,In Relationship,1,6
+S976,17,Male,Graduate,Canada,2.8,Facebook,No,5.5,,Single,1,7
+S977,17,Female,Undergraduate,Russia,4,Snapchat,Yes,6.5,,In Relationship,2,4
+S978,17,Female,Graduate,Canada,2.9,YouTube,Yes,7.4,,Single,3,3
+S979,17,Female,Undergraduate,France,5.9,Snapchat,No,7.9,,Single,2,6
+S980,16,Other,Graduate,China,3.4,Facebook,Yes,8.5,,Single,3,6
+S981,16,Other,Undergraduate,UK,6.2,Facebook,Yes,6.8,,Complicated,3,2
+S982,16,Male,Graduate,Bangladesh,2.2,Facebook,No,7.2,,In Relationship,3,2
+S983,16,Female,Undergraduate,UK,3,YouTube,Yes,7.9,,In Relationship,2,6
+S984,17,Male,Graduate,USA,6,LinkedIn,Yes,5.4,,Complicated,3,6
+S985,17,Male,Undergraduate,South Korea,5.5,Snapchat,Yes,6.6,,Complicated,4,2
+S986,17,Male,Graduate,Germany,5.6,Facebook,No,7.5,,Single,2,4
+S987,15,Male,Undergraduate,Australia,6,Facebook,Yes,8,,Single,4,7
+S988,16,Female,Graduate,India,7.5,Facebook,Yes,8.6,,Single,1,3
+S989,16,Male,Undergraduate,Japan,6.2,YouTube,No,6.9,,Single,1,4
+S990,17,Female,Graduate,Brazil,7.8,Snapchat,Yes,7.3,,Complicated,2,4
+S991,16,Female,Undergraduate,Sweden,2.6,LinkedIn,Yes,8,,Complicated,1,2
+S992,16,Other,Graduate,USA,2.4,Facebook,No,5.3,,Complicated,3,5
+S993,17,Female,Undergraduate,USA,5.1,YouTube,Yes,6.7,,In Relationship,1,3
+S994,15,Other,Graduate,Japan,6.9,Facebook,Yes,7.6,,In Relationship,2,3
+S995,15,Female,Undergraduate,South Korea,6.2,Twitter,Yes,8.1,,In Relationship,3,2
+S996,15,Female,Graduate,Sweden,3.4,TikTok,No,8.7,,Single,1,4
+S997,17,Female,Undergraduate,Germany,6.8,Twitter,Yes,7,,In Relationship,1,2
+S998,16,Other,Graduate,Brazil,4.4,Facebook,Yes,7.4,,Complicated,3,3
+S999,17,Other,Undergraduate,Mexico,6,Facebook,No,8.1,,Complicated,1,6
+S1000,17,Male,Graduate,Germany,7.8,Twitter,Yes,5.2,,In Relationship,1,5
